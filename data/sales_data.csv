@@ -1,0 +1,1001 @@
+order_id,order_date,branch,product,category,quantity,unit_price,unit_cost,discount_pct,marketing_channel
+ORD0001,2026-01-01,Bang Na,Matcha Milk Tea,Milk Tea,5,110,45,0,Facebook
+ORD0002,2026-01-01,Silom,Brown Sugar Milk Tea,Milk Tea,2,105,42,20,TikTok
+ORD0003,2026-01-02,Asok,Croissant,Snacks,3,65,28,15,Walk-in
+ORD0004,2026-01-02,On Nut,Croissant,Snacks,6,65,28,0,Facebook
+ORD0005,2026-01-02,On Nut,Americano,Coffee,3,75,25,0,LINE
+ORD0006,2026-01-02,Asok,Matcha Milk Tea,Milk Tea,4,110,45,20,Instagram
+ORD0007,2026-01-02,Bang Na,Croissant,Snacks,1,65,28,10,Walk-in
+ORD0008,2026-01-03,Asok,Matcha Milk Tea,Milk Tea,1,110,45,5,Facebook
+ORD0009,2026-01-03,Silom,Americano,Coffee,1,75,25,5,Walk-in
+ORD0010,2026-01-03,Silom,Peach Tea,Fruit Tea,1,85,28,0,Walk-in
+ORD0011,2026-01-04,Asok,Passion Fruit Tea,Fruit Tea,3,90,30,0,TikTok
+ORD0012,2026-01-04,Siam,Americano,Coffee,1,75,25,10,Walk-in
+ORD0013,2026-01-04,Silom,Brown Sugar Milk Tea,Milk Tea,5,105,42,15,LINE
+ORD0014,2026-01-04,Bang Na,Chocolate Cookie,Snacks,4,45,18,15,Instagram
+ORD0015,2026-01-04,Asok,Passion Fruit Tea,Fruit Tea,3,90,30,15,Walk-in
+ORD0016,2026-01-04,Asok,Passion Fruit Tea,Fruit Tea,5,90,30,10,LINE
+ORD0017,2026-01-05,Siam,Latte,Coffee,6,95,38,0,Facebook
+ORD0018,2026-01-05,Siam,Classic Milk Tea,Milk Tea,6,85,32,0,Walk-in
+ORD0019,2026-01-05,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,10,Walk-in
+ORD0020,2026-01-06,Bang Na,Latte,Coffee,5,95,38,15,Instagram
+ORD0021,2026-01-06,Asok,Classic Milk Tea,Milk Tea,2,85,32,0,TikTok
+ORD0022,2026-01-06,Siam,Classic Milk Tea,Milk Tea,2,85,32,10,Facebook
+ORD0023,2026-01-06,Silom,Croissant,Snacks,3,65,28,15,Walk-in
+ORD0024,2026-01-06,Siam,Matcha Milk Tea,Milk Tea,1,110,45,20,Walk-in
+ORD0025,2026-01-07,Bang Na,Matcha Milk Tea,Milk Tea,3,110,45,0,LINE
+ORD0026,2026-01-07,Silom,Brown Sugar Milk Tea,Milk Tea,6,105,42,10,Facebook
+ORD0027,2026-01-08,Siam,Croissant,Snacks,2,65,28,10,Walk-in
+ORD0028,2026-01-08,On Nut,Peach Tea,Fruit Tea,4,85,28,10,Walk-in
+ORD0029,2026-01-08,Bang Na,Brown Sugar Milk Tea,Milk Tea,2,105,42,10,Walk-in
+ORD0030,2026-01-08,Bang Na,Americano,Coffee,5,75,25,0,Walk-in
+ORD0031,2026-01-08,On Nut,Peach Tea,Fruit Tea,6,85,28,15,Walk-in
+ORD0032,2026-01-08,Bang Na,Latte,Coffee,4,95,38,15,Facebook
+ORD0033,2026-01-08,Silom,Matcha Milk Tea,Milk Tea,5,110,45,15,Walk-in
+ORD0034,2026-01-08,Silom,Peach Tea,Fruit Tea,4,85,28,15,LINE
+ORD0035,2026-01-08,On Nut,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Walk-in
+ORD0036,2026-01-09,Asok,Chocolate Cookie,Snacks,1,45,18,5,Walk-in
+ORD0037,2026-01-09,Silom,Matcha Milk Tea,Milk Tea,4,110,45,0,Walk-in
+ORD0038,2026-01-09,Bang Na,Croissant,Snacks,3,65,28,0,Facebook
+ORD0039,2026-01-09,On Nut,Peach Tea,Fruit Tea,2,85,28,10,Walk-in
+ORD0040,2026-01-09,Asok,Croissant,Snacks,3,65,28,0,Walk-in
+ORD0041,2026-01-09,Siam,Latte,Coffee,4,95,38,0,Walk-in
+ORD0042,2026-01-10,Bang Na,Latte,Coffee,4,95,38,0,Facebook
+ORD0043,2026-01-10,Silom,Latte,Coffee,4,95,38,0,Facebook
+ORD0044,2026-01-10,Silom,Americano,Coffee,6,75,25,10,Walk-in
+ORD0045,2026-01-10,Siam,Classic Milk Tea,Milk Tea,1,85,32,0,Facebook
+ORD0046,2026-01-11,Asok,Matcha Milk Tea,Milk Tea,1,110,45,0,Instagram
+ORD0047,2026-01-11,On Nut,Brown Sugar Milk Tea,Milk Tea,5,105,42,10,Walk-in
+ORD0048,2026-01-11,Bang Na,Chocolate Cookie,Snacks,5,45,18,0,Walk-in
+ORD0049,2026-01-11,Bang Na,Americano,Coffee,2,75,25,10,TikTok
+ORD0050,2026-01-11,Asok,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,Instagram
+ORD0051,2026-01-11,Bang Na,Chocolate Cookie,Snacks,5,45,18,0,Facebook
+ORD0052,2026-01-12,Bang Na,Chocolate Cookie,Snacks,2,45,18,15,TikTok
+ORD0053,2026-01-12,Siam,Croissant,Snacks,1,65,28,0,Instagram
+ORD0054,2026-01-12,On Nut,Americano,Coffee,6,75,25,10,Walk-in
+ORD0055,2026-01-12,Siam,Passion Fruit Tea,Fruit Tea,6,90,30,5,Instagram
+ORD0056,2026-01-12,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,0,LINE
+ORD0057,2026-01-12,Asok,Latte,Coffee,6,95,38,0,Walk-in
+ORD0058,2026-01-12,Bang Na,Americano,Coffee,1,75,25,10,LINE
+ORD0059,2026-01-12,Silom,Latte,Coffee,4,95,38,15,Walk-in
+ORD0060,2026-01-12,On Nut,Latte,Coffee,5,95,38,0,TikTok
+ORD0061,2026-01-13,Asok,Chocolate Cookie,Snacks,4,45,18,0,Instagram
+ORD0062,2026-01-13,Bang Na,Classic Milk Tea,Milk Tea,6,85,32,0,Facebook
+ORD0063,2026-01-13,Bang Na,Peach Tea,Fruit Tea,2,85,28,0,Walk-in
+ORD0064,2026-01-13,Silom,Passion Fruit Tea,Fruit Tea,3,90,30,0,Instagram
+ORD0065,2026-01-13,On Nut,Peach Tea,Fruit Tea,1,85,28,10,Walk-in
+ORD0066,2026-01-13,Siam,Chocolate Cookie,Snacks,5,45,18,0,TikTok
+ORD0067,2026-01-13,On Nut,Croissant,Snacks,1,65,28,5,Facebook
+ORD0068,2026-01-13,Asok,Peach Tea,Fruit Tea,3,85,28,15,Walk-in
+ORD0069,2026-01-14,On Nut,Croissant,Snacks,3,65,28,0,Walk-in
+ORD0070,2026-01-14,Bang Na,Croissant,Snacks,6,65,28,0,Walk-in
+ORD0071,2026-01-14,Bang Na,Americano,Coffee,5,75,25,5,Walk-in
+ORD0072,2026-01-14,Asok,Chocolate Cookie,Snacks,6,45,18,20,Walk-in
+ORD0073,2026-01-14,Bang Na,Americano,Coffee,1,75,25,5,Walk-in
+ORD0074,2026-01-14,Asok,Brown Sugar Milk Tea,Milk Tea,1,105,42,0,TikTok
+ORD0075,2026-01-15,Siam,Chocolate Cookie,Snacks,2,45,18,10,Walk-in
+ORD0076,2026-01-15,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,0,Facebook
+ORD0077,2026-01-15,On Nut,Peach Tea,Fruit Tea,6,85,28,20,Walk-in
+ORD0078,2026-01-15,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,0,Instagram
+ORD0079,2026-01-15,Silom,Latte,Coffee,3,95,38,10,Instagram
+ORD0080,2026-01-16,Siam,Latte,Coffee,3,95,38,5,Facebook
+ORD0081,2026-01-16,Silom,Croissant,Snacks,5,65,28,0,Facebook
+ORD0082,2026-01-16,Siam,Americano,Coffee,6,75,25,0,LINE
+ORD0083,2026-01-16,On Nut,Classic Milk Tea,Milk Tea,3,85,32,0,LINE
+ORD0084,2026-01-16,Asok,Matcha Milk Tea,Milk Tea,1,110,45,0,LINE
+ORD0085,2026-01-17,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,0,Walk-in
+ORD0086,2026-01-17,On Nut,Americano,Coffee,5,75,25,0,TikTok
+ORD0087,2026-01-17,On Nut,Matcha Milk Tea,Milk Tea,5,110,45,15,Walk-in
+ORD0088,2026-01-17,Bang Na,Passion Fruit Tea,Fruit Tea,3,90,30,10,Facebook
+ORD0089,2026-01-17,On Nut,Peach Tea,Fruit Tea,1,85,28,0,Walk-in
+ORD0090,2026-01-17,Bang Na,Classic Milk Tea,Milk Tea,6,85,32,10,TikTok
+ORD0091,2026-01-17,Silom,Croissant,Snacks,5,65,28,0,Walk-in
+ORD0092,2026-01-17,Bang Na,Americano,Coffee,5,75,25,0,TikTok
+ORD0093,2026-01-18,Siam,Classic Milk Tea,Milk Tea,3,85,32,0,Instagram
+ORD0094,2026-01-18,Asok,Classic Milk Tea,Milk Tea,4,85,32,0,Walk-in
+ORD0095,2026-01-19,Siam,Passion Fruit Tea,Fruit Tea,5,90,30,0,TikTok
+ORD0096,2026-01-19,Siam,Brown Sugar Milk Tea,Milk Tea,1,105,42,0,Facebook
+ORD0097,2026-01-19,On Nut,Passion Fruit Tea,Fruit Tea,3,90,30,5,Walk-in
+ORD0098,2026-01-19,Siam,Matcha Milk Tea,Milk Tea,4,110,45,20,Walk-in
+ORD0099,2026-01-19,On Nut,Brown Sugar Milk Tea,Milk Tea,5,105,42,15,Walk-in
+ORD0100,2026-01-19,Asok,Classic Milk Tea,Milk Tea,3,85,32,10,Facebook
+ORD0101,2026-01-20,Bang Na,Peach Tea,Fruit Tea,4,85,28,0,Facebook
+ORD0102,2026-01-20,Asok,Latte,Coffee,5,95,38,0,LINE
+ORD0103,2026-01-20,Silom,Latte,Coffee,6,95,38,20,Facebook
+ORD0104,2026-01-20,Siam,Chocolate Cookie,Snacks,1,45,18,15,LINE
+ORD0105,2026-01-20,Silom,Croissant,Snacks,3,65,28,0,TikTok
+ORD0106,2026-01-20,Asok,Peach Tea,Fruit Tea,4,85,28,0,Walk-in
+ORD0107,2026-01-20,Silom,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,Walk-in
+ORD0108,2026-01-20,Siam,Peach Tea,Fruit Tea,6,85,28,15,TikTok
+ORD0109,2026-01-21,Bang Na,Peach Tea,Fruit Tea,4,85,28,0,Facebook
+ORD0110,2026-01-21,Asok,Croissant,Snacks,4,65,28,10,Walk-in
+ORD0111,2026-01-21,Bang Na,Americano,Coffee,5,75,25,15,Walk-in
+ORD0112,2026-01-21,On Nut,Peach Tea,Fruit Tea,1,85,28,0,Walk-in
+ORD0113,2026-01-21,Bang Na,Passion Fruit Tea,Fruit Tea,6,90,30,10,Facebook
+ORD0114,2026-01-22,Bang Na,Peach Tea,Fruit Tea,4,85,28,0,TikTok
+ORD0115,2026-01-22,Asok,Croissant,Snacks,1,65,28,0,Walk-in
+ORD0116,2026-01-22,Silom,Latte,Coffee,5,95,38,5,Walk-in
+ORD0117,2026-01-22,On Nut,Brown Sugar Milk Tea,Milk Tea,3,105,42,10,TikTok
+ORD0118,2026-01-22,Siam,Latte,Coffee,2,95,38,0,Facebook
+ORD0119,2026-01-23,Siam,Croissant,Snacks,6,65,28,15,Facebook
+ORD0120,2026-01-23,On Nut,Americano,Coffee,3,75,25,0,Walk-in
+ORD0121,2026-01-23,Silom,Matcha Milk Tea,Milk Tea,6,110,45,15,Instagram
+ORD0122,2026-01-23,On Nut,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0123,2026-01-24,On Nut,Latte,Coffee,6,95,38,15,Facebook
+ORD0124,2026-01-24,Silom,Croissant,Snacks,1,65,28,10,Facebook
+ORD0125,2026-01-24,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,15,Walk-in
+ORD0126,2026-01-24,Silom,Croissant,Snacks,5,65,28,5,Walk-in
+ORD0127,2026-01-25,On Nut,Latte,Coffee,6,95,38,0,Walk-in
+ORD0128,2026-01-25,Bang Na,Passion Fruit Tea,Fruit Tea,3,90,30,5,Walk-in
+ORD0129,2026-01-25,On Nut,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0130,2026-01-25,Silom,Croissant,Snacks,6,65,28,10,Facebook
+ORD0131,2026-01-26,Silom,Chocolate Cookie,Snacks,5,45,18,0,Instagram
+ORD0132,2026-01-26,Siam,Passion Fruit Tea,Fruit Tea,6,90,30,0,TikTok
+ORD0133,2026-01-26,Siam,Croissant,Snacks,2,65,28,0,Walk-in
+ORD0134,2026-01-26,Bang Na,Brown Sugar Milk Tea,Milk Tea,1,105,42,5,Instagram
+ORD0135,2026-01-26,On Nut,Passion Fruit Tea,Fruit Tea,1,90,30,0,Walk-in
+ORD0136,2026-01-27,Asok,Peach Tea,Fruit Tea,5,85,28,0,Facebook
+ORD0137,2026-01-27,Bang Na,Croissant,Snacks,3,65,28,5,TikTok
+ORD0138,2026-01-27,Silom,Passion Fruit Tea,Fruit Tea,6,90,30,10,Instagram
+ORD0139,2026-01-27,Silom,Matcha Milk Tea,Milk Tea,5,110,45,0,Walk-in
+ORD0140,2026-01-27,Silom,Chocolate Cookie,Snacks,5,45,18,5,Walk-in
+ORD0141,2026-01-27,Siam,Americano,Coffee,2,75,25,0,Instagram
+ORD0142,2026-01-27,Bang Na,Matcha Milk Tea,Milk Tea,4,110,45,15,Facebook
+ORD0143,2026-01-28,Silom,Chocolate Cookie,Snacks,2,45,18,5,Instagram
+ORD0144,2026-01-28,Siam,Peach Tea,Fruit Tea,2,85,28,10,Walk-in
+ORD0145,2026-01-28,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,0,Walk-in
+ORD0146,2026-01-28,Silom,Peach Tea,Fruit Tea,5,85,28,0,Facebook
+ORD0147,2026-01-28,Bang Na,Chocolate Cookie,Snacks,6,45,18,0,Facebook
+ORD0148,2026-01-28,Bang Na,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,Facebook
+ORD0149,2026-01-28,Asok,Chocolate Cookie,Snacks,5,45,18,0,Walk-in
+ORD0150,2026-01-28,Bang Na,Chocolate Cookie,Snacks,6,45,18,5,TikTok
+ORD0151,2026-01-29,Bang Na,Americano,Coffee,1,75,25,15,Walk-in
+ORD0152,2026-01-29,On Nut,Classic Milk Tea,Milk Tea,6,85,32,0,Walk-in
+ORD0153,2026-01-29,Asok,Matcha Milk Tea,Milk Tea,6,110,45,15,TikTok
+ORD0154,2026-01-30,Bang Na,Latte,Coffee,5,95,38,20,Walk-in
+ORD0155,2026-01-30,Siam,Brown Sugar Milk Tea,Milk Tea,2,105,42,20,Facebook
+ORD0156,2026-01-30,Siam,Peach Tea,Fruit Tea,6,85,28,15,Facebook
+ORD0157,2026-01-30,Silom,Peach Tea,Fruit Tea,1,85,28,15,Walk-in
+ORD0158,2026-01-30,On Nut,Passion Fruit Tea,Fruit Tea,4,90,30,15,Facebook
+ORD0159,2026-01-30,Silom,Chocolate Cookie,Snacks,3,45,18,0,Instagram
+ORD0160,2026-01-31,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,15,Walk-in
+ORD0161,2026-01-31,On Nut,Passion Fruit Tea,Fruit Tea,2,90,30,20,TikTok
+ORD0162,2026-01-31,Siam,Brown Sugar Milk Tea,Milk Tea,6,105,42,0,Walk-in
+ORD0163,2026-01-31,On Nut,Classic Milk Tea,Milk Tea,6,85,32,0,LINE
+ORD0164,2026-02-01,On Nut,Chocolate Cookie,Snacks,2,45,18,15,Facebook
+ORD0165,2026-02-01,On Nut,Classic Milk Tea,Milk Tea,4,85,32,0,LINE
+ORD0166,2026-02-01,Bang Na,Peach Tea,Fruit Tea,3,85,28,0,Walk-in
+ORD0167,2026-02-02,Asok,Classic Milk Tea,Milk Tea,3,85,32,0,Instagram
+ORD0168,2026-02-02,Bang Na,Matcha Milk Tea,Milk Tea,3,110,45,0,TikTok
+ORD0169,2026-02-03,On Nut,Peach Tea,Fruit Tea,3,85,28,5,Facebook
+ORD0170,2026-02-03,Silom,Latte,Coffee,2,95,38,20,Instagram
+ORD0171,2026-02-03,Silom,Classic Milk Tea,Milk Tea,4,85,32,10,Walk-in
+ORD0172,2026-02-03,Asok,Americano,Coffee,5,75,25,0,Walk-in
+ORD0173,2026-02-03,Silom,Latte,Coffee,3,95,38,5,Walk-in
+ORD0174,2026-02-03,Asok,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Walk-in
+ORD0175,2026-02-03,Siam,Brown Sugar Milk Tea,Milk Tea,1,105,42,15,Walk-in
+ORD0176,2026-02-04,Siam,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0177,2026-02-04,On Nut,Chocolate Cookie,Snacks,4,45,18,15,Instagram
+ORD0178,2026-02-04,Bang Na,Passion Fruit Tea,Fruit Tea,1,90,30,15,Instagram
+ORD0179,2026-02-04,On Nut,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,LINE
+ORD0180,2026-02-04,Silom,Peach Tea,Fruit Tea,5,85,28,0,LINE
+ORD0181,2026-02-04,Silom,Chocolate Cookie,Snacks,1,45,18,0,Walk-in
+ORD0182,2026-02-05,Siam,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0183,2026-02-05,Siam,Matcha Milk Tea,Milk Tea,2,110,45,15,Instagram
+ORD0184,2026-02-05,Siam,Americano,Coffee,4,75,25,10,Instagram
+ORD0185,2026-02-05,Asok,Brown Sugar Milk Tea,Milk Tea,4,105,42,10,TikTok
+ORD0186,2026-02-05,Siam,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,Walk-in
+ORD0187,2026-02-05,Bang Na,Classic Milk Tea,Milk Tea,1,85,32,0,Facebook
+ORD0188,2026-02-05,Asok,Brown Sugar Milk Tea,Milk Tea,3,105,42,15,Instagram
+ORD0189,2026-02-05,Siam,Americano,Coffee,6,75,25,0,Instagram
+ORD0190,2026-02-05,Bang Na,Chocolate Cookie,Snacks,6,45,18,15,Walk-in
+ORD0191,2026-02-06,Silom,Passion Fruit Tea,Fruit Tea,4,90,30,15,Walk-in
+ORD0192,2026-02-06,On Nut,Americano,Coffee,1,75,25,0,Facebook
+ORD0193,2026-02-06,Siam,Chocolate Cookie,Snacks,5,45,18,0,Walk-in
+ORD0194,2026-02-07,On Nut,Peach Tea,Fruit Tea,3,85,28,0,Walk-in
+ORD0195,2026-02-07,Silom,Brown Sugar Milk Tea,Milk Tea,1,105,42,0,Walk-in
+ORD0196,2026-02-07,On Nut,Peach Tea,Fruit Tea,3,85,28,0,Walk-in
+ORD0197,2026-02-07,Bang Na,Matcha Milk Tea,Milk Tea,4,110,45,20,TikTok
+ORD0198,2026-02-07,Silom,Matcha Milk Tea,Milk Tea,3,110,45,15,TikTok
+ORD0199,2026-02-07,Bang Na,Classic Milk Tea,Milk Tea,6,85,32,0,Instagram
+ORD0200,2026-02-08,Bang Na,Chocolate Cookie,Snacks,2,45,18,5,Walk-in
+ORD0201,2026-02-08,Bang Na,Matcha Milk Tea,Milk Tea,3,110,45,0,Walk-in
+ORD0202,2026-02-08,Bang Na,Chocolate Cookie,Snacks,4,45,18,0,Walk-in
+ORD0203,2026-02-08,Asok,Chocolate Cookie,Snacks,5,45,18,10,Facebook
+ORD0204,2026-02-08,Siam,Passion Fruit Tea,Fruit Tea,2,90,30,15,Facebook
+ORD0205,2026-02-09,Siam,Passion Fruit Tea,Fruit Tea,2,90,30,20,Walk-in
+ORD0206,2026-02-09,Bang Na,Matcha Milk Tea,Milk Tea,5,110,45,15,Walk-in
+ORD0207,2026-02-09,Siam,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0208,2026-02-09,Silom,Classic Milk Tea,Milk Tea,3,85,32,0,Walk-in
+ORD0209,2026-02-09,Bang Na,Americano,Coffee,4,75,25,0,Facebook
+ORD0210,2026-02-09,Siam,Peach Tea,Fruit Tea,3,85,28,0,Walk-in
+ORD0211,2026-02-09,Silom,Brown Sugar Milk Tea,Milk Tea,1,105,42,0,Walk-in
+ORD0212,2026-02-09,On Nut,Americano,Coffee,5,75,25,10,Walk-in
+ORD0213,2026-02-10,Bang Na,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Facebook
+ORD0214,2026-02-10,On Nut,Latte,Coffee,5,95,38,0,TikTok
+ORD0215,2026-02-10,Silom,Croissant,Snacks,5,65,28,5,Walk-in
+ORD0216,2026-02-10,On Nut,Classic Milk Tea,Milk Tea,5,85,32,20,Facebook
+ORD0217,2026-02-10,Siam,Classic Milk Tea,Milk Tea,1,85,32,15,Facebook
+ORD0218,2026-02-10,Bang Na,Chocolate Cookie,Snacks,1,45,18,10,Facebook
+ORD0219,2026-02-11,Silom,Matcha Milk Tea,Milk Tea,5,110,45,10,Facebook
+ORD0220,2026-02-11,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,20,TikTok
+ORD0221,2026-02-11,On Nut,Americano,Coffee,3,75,25,10,Walk-in
+ORD0222,2026-02-11,Bang Na,Matcha Milk Tea,Milk Tea,5,110,45,0,Walk-in
+ORD0223,2026-02-11,Bang Na,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,Walk-in
+ORD0224,2026-02-11,Asok,Peach Tea,Fruit Tea,1,85,28,0,Instagram
+ORD0225,2026-02-11,Bang Na,Passion Fruit Tea,Fruit Tea,4,90,30,10,Walk-in
+ORD0226,2026-02-12,On Nut,Chocolate Cookie,Snacks,5,45,18,15,Walk-in
+ORD0227,2026-02-12,Siam,Latte,Coffee,5,95,38,5,Walk-in
+ORD0228,2026-02-12,On Nut,Chocolate Cookie,Snacks,4,45,18,15,Walk-in
+ORD0229,2026-02-12,Asok,Classic Milk Tea,Milk Tea,5,85,32,0,Walk-in
+ORD0230,2026-02-13,Siam,Americano,Coffee,2,75,25,0,Walk-in
+ORD0231,2026-02-13,Asok,Peach Tea,Fruit Tea,1,85,28,0,Instagram
+ORD0232,2026-02-13,Bang Na,Americano,Coffee,5,75,25,0,Instagram
+ORD0233,2026-02-13,Asok,Croissant,Snacks,3,65,28,0,Facebook
+ORD0234,2026-02-13,Bang Na,Latte,Coffee,5,95,38,0,LINE
+ORD0235,2026-02-14,Silom,Latte,Coffee,6,95,38,10,Facebook
+ORD0236,2026-02-14,Siam,Matcha Milk Tea,Milk Tea,5,110,45,0,Walk-in
+ORD0237,2026-02-14,Bang Na,Classic Milk Tea,Milk Tea,4,85,32,10,Walk-in
+ORD0238,2026-02-14,Bang Na,Chocolate Cookie,Snacks,4,45,18,0,Facebook
+ORD0239,2026-02-14,Siam,Passion Fruit Tea,Fruit Tea,4,90,30,5,Facebook
+ORD0240,2026-02-14,Silom,Americano,Coffee,2,75,25,10,Walk-in
+ORD0241,2026-02-15,Siam,Matcha Milk Tea,Milk Tea,2,110,45,15,Instagram
+ORD0242,2026-02-15,Silom,Croissant,Snacks,6,65,28,0,TikTok
+ORD0243,2026-02-15,Siam,Matcha Milk Tea,Milk Tea,4,110,45,15,LINE
+ORD0244,2026-02-15,Silom,Chocolate Cookie,Snacks,5,45,18,10,LINE
+ORD0245,2026-02-15,Asok,Croissant,Snacks,5,65,28,10,TikTok
+ORD0246,2026-02-15,Bang Na,Classic Milk Tea,Milk Tea,1,85,32,0,Instagram
+ORD0247,2026-02-15,Asok,Latte,Coffee,3,95,38,0,Facebook
+ORD0248,2026-02-15,Siam,Matcha Milk Tea,Milk Tea,2,110,45,15,TikTok
+ORD0249,2026-02-16,Siam,Croissant,Snacks,6,65,28,0,Instagram
+ORD0250,2026-02-16,On Nut,Croissant,Snacks,1,65,28,0,TikTok
+ORD0251,2026-02-16,Bang Na,Passion Fruit Tea,Fruit Tea,5,90,30,20,TikTok
+ORD0252,2026-02-16,Bang Na,Chocolate Cookie,Snacks,3,45,18,0,Walk-in
+ORD0253,2026-02-16,On Nut,Croissant,Snacks,2,65,28,0,Instagram
+ORD0254,2026-02-16,On Nut,Brown Sugar Milk Tea,Milk Tea,3,105,42,15,Walk-in
+ORD0255,2026-02-16,Bang Na,Americano,Coffee,4,75,25,0,Facebook
+ORD0256,2026-02-17,Siam,Americano,Coffee,2,75,25,5,TikTok
+ORD0257,2026-02-17,Bang Na,Matcha Milk Tea,Milk Tea,5,110,45,0,Facebook
+ORD0258,2026-02-17,Bang Na,Classic Milk Tea,Milk Tea,6,85,32,5,Instagram
+ORD0259,2026-02-17,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,0,Walk-in
+ORD0260,2026-02-17,On Nut,Croissant,Snacks,6,65,28,10,Instagram
+ORD0261,2026-02-18,On Nut,Chocolate Cookie,Snacks,1,45,18,5,Walk-in
+ORD0262,2026-02-18,Bang Na,Chocolate Cookie,Snacks,4,45,18,0,Facebook
+ORD0263,2026-02-18,On Nut,Americano,Coffee,5,75,25,10,TikTok
+ORD0264,2026-02-18,On Nut,Americano,Coffee,1,75,25,5,Walk-in
+ORD0265,2026-02-18,Bang Na,Passion Fruit Tea,Fruit Tea,1,90,30,5,Facebook
+ORD0266,2026-02-19,Bang Na,Peach Tea,Fruit Tea,3,85,28,0,Walk-in
+ORD0267,2026-02-19,Bang Na,Peach Tea,Fruit Tea,4,85,28,15,Walk-in
+ORD0268,2026-02-19,Asok,Chocolate Cookie,Snacks,6,45,18,10,Walk-in
+ORD0269,2026-02-19,Bang Na,Passion Fruit Tea,Fruit Tea,5,90,30,15,Walk-in
+ORD0270,2026-02-19,On Nut,Americano,Coffee,3,75,25,0,Facebook
+ORD0271,2026-02-19,Siam,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0272,2026-02-20,Asok,Latte,Coffee,4,95,38,15,Walk-in
+ORD0273,2026-02-20,Asok,Passion Fruit Tea,Fruit Tea,1,90,30,0,Walk-in
+ORD0274,2026-02-21,Asok,Chocolate Cookie,Snacks,2,45,18,0,Instagram
+ORD0275,2026-02-21,Silom,Peach Tea,Fruit Tea,6,85,28,0,Instagram
+ORD0276,2026-02-21,Asok,Classic Milk Tea,Milk Tea,2,85,32,0,Instagram
+ORD0277,2026-02-21,Bang Na,Classic Milk Tea,Milk Tea,2,85,32,0,Walk-in
+ORD0278,2026-02-21,On Nut,Passion Fruit Tea,Fruit Tea,3,90,30,15,Walk-in
+ORD0279,2026-02-21,On Nut,Classic Milk Tea,Milk Tea,1,85,32,10,TikTok
+ORD0280,2026-02-22,Silom,Chocolate Cookie,Snacks,3,45,18,15,TikTok
+ORD0281,2026-02-22,Asok,Passion Fruit Tea,Fruit Tea,6,90,30,10,Walk-in
+ORD0282,2026-02-22,Silom,Americano,Coffee,3,75,25,0,Facebook
+ORD0283,2026-02-22,Asok,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,LINE
+ORD0284,2026-02-22,On Nut,Matcha Milk Tea,Milk Tea,1,110,45,0,LINE
+ORD0285,2026-02-22,Silom,Croissant,Snacks,2,65,28,0,Walk-in
+ORD0286,2026-02-22,On Nut,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0287,2026-02-22,Siam,Peach Tea,Fruit Tea,4,85,28,10,TikTok
+ORD0288,2026-02-22,Silom,Americano,Coffee,2,75,25,0,Facebook
+ORD0289,2026-02-22,Bang Na,Peach Tea,Fruit Tea,6,85,28,0,Facebook
+ORD0290,2026-02-22,Bang Na,Americano,Coffee,4,75,25,5,TikTok
+ORD0291,2026-02-23,Silom,Classic Milk Tea,Milk Tea,6,85,32,0,Facebook
+ORD0292,2026-02-23,On Nut,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,Facebook
+ORD0293,2026-02-23,Asok,Chocolate Cookie,Snacks,1,45,18,10,TikTok
+ORD0294,2026-02-23,Asok,Croissant,Snacks,4,65,28,0,TikTok
+ORD0295,2026-02-23,Asok,Peach Tea,Fruit Tea,5,85,28,10,Walk-in
+ORD0296,2026-02-23,Bang Na,Americano,Coffee,5,75,25,0,TikTok
+ORD0297,2026-02-23,On Nut,Croissant,Snacks,6,65,28,10,Instagram
+ORD0298,2026-02-24,Bang Na,Americano,Coffee,4,75,25,0,LINE
+ORD0299,2026-02-24,Silom,Latte,Coffee,2,95,38,20,Facebook
+ORD0300,2026-02-24,Silom,Latte,Coffee,1,95,38,0,TikTok
+ORD0301,2026-02-24,Siam,Classic Milk Tea,Milk Tea,3,85,32,20,Instagram
+ORD0302,2026-02-25,Asok,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,Instagram
+ORD0303,2026-02-25,Silom,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Walk-in
+ORD0304,2026-02-26,Asok,Latte,Coffee,5,95,38,0,LINE
+ORD0305,2026-02-26,Asok,Croissant,Snacks,1,65,28,0,Facebook
+ORD0306,2026-02-26,Silom,Matcha Milk Tea,Milk Tea,4,110,45,0,Instagram
+ORD0307,2026-02-26,On Nut,Chocolate Cookie,Snacks,5,45,18,10,Facebook
+ORD0308,2026-02-26,On Nut,Passion Fruit Tea,Fruit Tea,3,90,30,10,TikTok
+ORD0309,2026-02-26,On Nut,Classic Milk Tea,Milk Tea,3,85,32,0,TikTok
+ORD0310,2026-02-27,Silom,Passion Fruit Tea,Fruit Tea,4,90,30,0,TikTok
+ORD0311,2026-02-27,Siam,Latte,Coffee,5,95,38,0,Instagram
+ORD0312,2026-02-27,Asok,Matcha Milk Tea,Milk Tea,5,110,45,0,Walk-in
+ORD0313,2026-02-27,Silom,Matcha Milk Tea,Milk Tea,5,110,45,15,Walk-in
+ORD0314,2026-02-27,Silom,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,Facebook
+ORD0315,2026-02-27,Siam,Croissant,Snacks,2,65,28,0,Walk-in
+ORD0316,2026-02-28,On Nut,Passion Fruit Tea,Fruit Tea,4,90,30,0,Facebook
+ORD0317,2026-02-28,Asok,Peach Tea,Fruit Tea,2,85,28,0,Walk-in
+ORD0318,2026-02-28,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,15,Walk-in
+ORD0319,2026-02-28,On Nut,Peach Tea,Fruit Tea,3,85,28,0,Instagram
+ORD0320,2026-03-01,Siam,Chocolate Cookie,Snacks,3,45,18,10,LINE
+ORD0321,2026-03-01,Asok,Chocolate Cookie,Snacks,1,45,18,0,Facebook
+ORD0322,2026-03-01,Silom,Matcha Milk Tea,Milk Tea,4,110,45,0,Walk-in
+ORD0323,2026-03-01,Asok,Peach Tea,Fruit Tea,5,85,28,5,Facebook
+ORD0324,2026-03-02,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,Facebook
+ORD0325,2026-03-02,Asok,Americano,Coffee,1,75,25,15,TikTok
+ORD0326,2026-03-02,Silom,Chocolate Cookie,Snacks,1,45,18,10,TikTok
+ORD0327,2026-03-02,Asok,Peach Tea,Fruit Tea,4,85,28,0,Instagram
+ORD0328,2026-03-02,Siam,Matcha Milk Tea,Milk Tea,1,110,45,0,Facebook
+ORD0329,2026-03-02,Bang Na,Croissant,Snacks,1,65,28,10,Walk-in
+ORD0330,2026-03-02,Siam,Brown Sugar Milk Tea,Milk Tea,2,105,42,5,Facebook
+ORD0331,2026-03-02,On Nut,Chocolate Cookie,Snacks,6,45,18,0,Walk-in
+ORD0332,2026-03-02,Bang Na,Americano,Coffee,2,75,25,10,Walk-in
+ORD0333,2026-03-02,On Nut,Passion Fruit Tea,Fruit Tea,1,90,30,10,Facebook
+ORD0334,2026-03-03,Silom,Latte,Coffee,5,95,38,0,Walk-in
+ORD0335,2026-03-03,Bang Na,Brown Sugar Milk Tea,Milk Tea,1,105,42,5,Walk-in
+ORD0336,2026-03-03,Bang Na,Passion Fruit Tea,Fruit Tea,4,90,30,0,Facebook
+ORD0337,2026-03-03,Siam,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0338,2026-03-03,Asok,Matcha Milk Tea,Milk Tea,6,110,45,0,TikTok
+ORD0339,2026-03-03,Asok,Croissant,Snacks,6,65,28,0,Instagram
+ORD0340,2026-03-04,Siam,Brown Sugar Milk Tea,Milk Tea,1,105,42,10,Walk-in
+ORD0341,2026-03-04,Bang Na,Passion Fruit Tea,Fruit Tea,2,90,30,0,LINE
+ORD0342,2026-03-04,Bang Na,Brown Sugar Milk Tea,Milk Tea,3,105,42,15,TikTok
+ORD0343,2026-03-04,Asok,Latte,Coffee,4,95,38,20,Facebook
+ORD0344,2026-03-04,Bang Na,Brown Sugar Milk Tea,Milk Tea,6,105,42,15,Facebook
+ORD0345,2026-03-04,On Nut,Passion Fruit Tea,Fruit Tea,6,90,30,15,Walk-in
+ORD0346,2026-03-05,Siam,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,TikTok
+ORD0347,2026-03-05,On Nut,Passion Fruit Tea,Fruit Tea,2,90,30,10,TikTok
+ORD0348,2026-03-05,Silom,Croissant,Snacks,1,65,28,0,TikTok
+ORD0349,2026-03-05,On Nut,Brown Sugar Milk Tea,Milk Tea,4,105,42,10,Facebook
+ORD0350,2026-03-05,Siam,Matcha Milk Tea,Milk Tea,3,110,45,10,Walk-in
+ORD0351,2026-03-06,Asok,Latte,Coffee,6,95,38,0,Walk-in
+ORD0352,2026-03-07,Siam,Peach Tea,Fruit Tea,2,85,28,10,Walk-in
+ORD0353,2026-03-07,Siam,Matcha Milk Tea,Milk Tea,1,110,45,0,Facebook
+ORD0354,2026-03-08,Silom,Americano,Coffee,1,75,25,0,Walk-in
+ORD0355,2026-03-08,Bang Na,Latte,Coffee,1,95,38,0,Walk-in
+ORD0356,2026-03-08,Asok,Americano,Coffee,5,75,25,5,Walk-in
+ORD0357,2026-03-08,Siam,Chocolate Cookie,Snacks,3,45,18,0,TikTok
+ORD0358,2026-03-08,On Nut,Brown Sugar Milk Tea,Milk Tea,5,105,42,15,Facebook
+ORD0359,2026-03-08,Bang Na,Passion Fruit Tea,Fruit Tea,5,90,30,5,Facebook
+ORD0360,2026-03-09,Silom,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,Walk-in
+ORD0361,2026-03-09,Silom,Passion Fruit Tea,Fruit Tea,6,90,30,10,Facebook
+ORD0362,2026-03-09,Bang Na,Brown Sugar Milk Tea,Milk Tea,6,105,42,0,Instagram
+ORD0363,2026-03-09,On Nut,Matcha Milk Tea,Milk Tea,4,110,45,0,Facebook
+ORD0364,2026-03-10,Silom,Brown Sugar Milk Tea,Milk Tea,6,105,42,15,TikTok
+ORD0365,2026-03-10,On Nut,Croissant,Snacks,2,65,28,5,TikTok
+ORD0366,2026-03-10,Asok,Croissant,Snacks,3,65,28,0,Facebook
+ORD0367,2026-03-10,Bang Na,Matcha Milk Tea,Milk Tea,5,110,45,0,Facebook
+ORD0368,2026-03-12,Silom,Classic Milk Tea,Milk Tea,1,85,32,10,Walk-in
+ORD0369,2026-03-12,Bang Na,Croissant,Snacks,3,65,28,5,Walk-in
+ORD0370,2026-03-12,Silom,Classic Milk Tea,Milk Tea,1,85,32,5,Facebook
+ORD0371,2026-03-12,Silom,Classic Milk Tea,Milk Tea,2,85,32,0,Walk-in
+ORD0372,2026-03-12,On Nut,Americano,Coffee,1,75,25,0,Facebook
+ORD0373,2026-03-13,Siam,Latte,Coffee,2,95,38,0,Instagram
+ORD0374,2026-03-13,Silom,Matcha Milk Tea,Milk Tea,6,110,45,0,Walk-in
+ORD0375,2026-03-13,Bang Na,Croissant,Snacks,5,65,28,10,Walk-in
+ORD0376,2026-03-13,Asok,Croissant,Snacks,2,65,28,20,Facebook
+ORD0377,2026-03-13,On Nut,Passion Fruit Tea,Fruit Tea,1,90,30,15,Walk-in
+ORD0378,2026-03-13,Asok,Americano,Coffee,2,75,25,0,Walk-in
+ORD0379,2026-03-14,Bang Na,Latte,Coffee,3,95,38,5,Walk-in
+ORD0380,2026-03-14,Asok,Peach Tea,Fruit Tea,2,85,28,0,Facebook
+ORD0381,2026-03-14,Bang Na,Classic Milk Tea,Milk Tea,3,85,32,0,Walk-in
+ORD0382,2026-03-14,Siam,Classic Milk Tea,Milk Tea,6,85,32,0,Walk-in
+ORD0383,2026-03-15,On Nut,Croissant,Snacks,3,65,28,0,TikTok
+ORD0384,2026-03-15,Asok,Classic Milk Tea,Milk Tea,5,85,32,10,Instagram
+ORD0385,2026-03-15,Siam,Croissant,Snacks,6,65,28,0,Walk-in
+ORD0386,2026-03-15,Silom,Matcha Milk Tea,Milk Tea,5,110,45,0,Walk-in
+ORD0387,2026-03-16,Silom,Matcha Milk Tea,Milk Tea,4,110,45,15,Facebook
+ORD0388,2026-03-16,Siam,Latte,Coffee,4,95,38,0,Instagram
+ORD0389,2026-03-16,Bang Na,Classic Milk Tea,Milk Tea,2,85,32,5,Walk-in
+ORD0390,2026-03-16,On Nut,Matcha Milk Tea,Milk Tea,4,110,45,20,TikTok
+ORD0391,2026-03-16,Silom,Brown Sugar Milk Tea,Milk Tea,2,105,42,15,Walk-in
+ORD0392,2026-03-16,On Nut,Passion Fruit Tea,Fruit Tea,1,90,30,0,Walk-in
+ORD0393,2026-03-17,On Nut,Americano,Coffee,6,75,25,0,Walk-in
+ORD0394,2026-03-17,Asok,Brown Sugar Milk Tea,Milk Tea,6,105,42,15,Walk-in
+ORD0395,2026-03-17,Siam,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0396,2026-03-17,Asok,Peach Tea,Fruit Tea,4,85,28,20,Facebook
+ORD0397,2026-03-18,On Nut,Americano,Coffee,6,75,25,15,Facebook
+ORD0398,2026-03-18,Bang Na,Peach Tea,Fruit Tea,1,85,28,0,Instagram
+ORD0399,2026-03-18,Asok,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,Walk-in
+ORD0400,2026-03-18,On Nut,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0401,2026-03-19,On Nut,Latte,Coffee,5,95,38,15,Walk-in
+ORD0402,2026-03-19,Asok,Matcha Milk Tea,Milk Tea,2,110,45,15,Walk-in
+ORD0403,2026-03-19,On Nut,Latte,Coffee,6,95,38,0,Walk-in
+ORD0404,2026-03-19,Bang Na,Croissant,Snacks,3,65,28,20,Facebook
+ORD0405,2026-03-19,Asok,Chocolate Cookie,Snacks,1,45,18,10,Walk-in
+ORD0406,2026-03-20,Bang Na,Matcha Milk Tea,Milk Tea,1,110,45,0,Facebook
+ORD0407,2026-03-20,Siam,Chocolate Cookie,Snacks,4,45,18,0,Facebook
+ORD0408,2026-03-20,On Nut,Classic Milk Tea,Milk Tea,5,85,32,0,TikTok
+ORD0409,2026-03-20,Asok,Matcha Milk Tea,Milk Tea,1,110,45,0,TikTok
+ORD0410,2026-03-20,On Nut,Brown Sugar Milk Tea,Milk Tea,4,105,42,15,Instagram
+ORD0411,2026-03-21,Siam,Brown Sugar Milk Tea,Milk Tea,6,105,42,10,Instagram
+ORD0412,2026-03-22,Silom,Latte,Coffee,4,95,38,10,Facebook
+ORD0413,2026-03-22,Asok,Matcha Milk Tea,Milk Tea,5,110,45,0,TikTok
+ORD0414,2026-03-22,Asok,Latte,Coffee,3,95,38,20,Instagram
+ORD0415,2026-03-22,Siam,Americano,Coffee,6,75,25,20,TikTok
+ORD0416,2026-03-22,Asok,Matcha Milk Tea,Milk Tea,5,110,45,5,LINE
+ORD0417,2026-03-22,Siam,Brown Sugar Milk Tea,Milk Tea,6,105,42,5,TikTok
+ORD0418,2026-03-22,Bang Na,Chocolate Cookie,Snacks,6,45,18,0,Facebook
+ORD0419,2026-03-23,Silom,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,LINE
+ORD0420,2026-03-23,Silom,Matcha Milk Tea,Milk Tea,3,110,45,15,TikTok
+ORD0421,2026-03-23,Siam,Passion Fruit Tea,Fruit Tea,4,90,30,15,Walk-in
+ORD0422,2026-03-23,Asok,Chocolate Cookie,Snacks,3,45,18,0,Facebook
+ORD0423,2026-03-23,Silom,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,LINE
+ORD0424,2026-03-23,Asok,Classic Milk Tea,Milk Tea,3,85,32,5,Facebook
+ORD0425,2026-03-24,Asok,Chocolate Cookie,Snacks,4,45,18,0,Instagram
+ORD0426,2026-03-24,Asok,Matcha Milk Tea,Milk Tea,3,110,45,0,LINE
+ORD0427,2026-03-24,Siam,Passion Fruit Tea,Fruit Tea,1,90,30,10,Walk-in
+ORD0428,2026-03-24,Bang Na,Peach Tea,Fruit Tea,3,85,28,0,Walk-in
+ORD0429,2026-03-24,Siam,Latte,Coffee,3,95,38,0,Walk-in
+ORD0430,2026-03-24,Siam,Peach Tea,Fruit Tea,3,85,28,5,TikTok
+ORD0431,2026-03-25,On Nut,Latte,Coffee,3,95,38,0,Walk-in
+ORD0432,2026-03-25,Asok,Latte,Coffee,3,95,38,0,Walk-in
+ORD0433,2026-03-25,Bang Na,Peach Tea,Fruit Tea,1,85,28,0,Walk-in
+ORD0434,2026-03-25,On Nut,Matcha Milk Tea,Milk Tea,5,110,45,0,LINE
+ORD0435,2026-03-25,Siam,Chocolate Cookie,Snacks,1,45,18,5,Instagram
+ORD0436,2026-03-25,Siam,Americano,Coffee,4,75,25,20,Facebook
+ORD0437,2026-03-25,Silom,Americano,Coffee,4,75,25,10,Walk-in
+ORD0438,2026-03-25,Asok,Classic Milk Tea,Milk Tea,2,85,32,15,Walk-in
+ORD0439,2026-03-25,Silom,Passion Fruit Tea,Fruit Tea,4,90,30,5,Walk-in
+ORD0440,2026-03-25,Asok,Passion Fruit Tea,Fruit Tea,6,90,30,0,Instagram
+ORD0441,2026-03-26,Asok,Passion Fruit Tea,Fruit Tea,1,90,30,15,Walk-in
+ORD0442,2026-03-26,Bang Na,Peach Tea,Fruit Tea,5,85,28,0,Instagram
+ORD0443,2026-03-26,On Nut,Peach Tea,Fruit Tea,2,85,28,15,Walk-in
+ORD0444,2026-03-26,On Nut,Latte,Coffee,2,95,38,0,TikTok
+ORD0445,2026-03-26,On Nut,Matcha Milk Tea,Milk Tea,1,110,45,15,Walk-in
+ORD0446,2026-03-26,Siam,Latte,Coffee,1,95,38,0,TikTok
+ORD0447,2026-03-26,Bang Na,Classic Milk Tea,Milk Tea,2,85,32,15,Facebook
+ORD0448,2026-03-26,On Nut,Peach Tea,Fruit Tea,3,85,28,0,Instagram
+ORD0449,2026-03-26,Silom,Classic Milk Tea,Milk Tea,2,85,32,5,Instagram
+ORD0450,2026-03-27,Bang Na,Peach Tea,Fruit Tea,5,85,28,10,Walk-in
+ORD0451,2026-03-27,Siam,Passion Fruit Tea,Fruit Tea,4,90,30,0,Walk-in
+ORD0452,2026-03-28,Bang Na,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Walk-in
+ORD0453,2026-03-28,Siam,Brown Sugar Milk Tea,Milk Tea,1,105,42,0,Instagram
+ORD0454,2026-03-28,Asok,Matcha Milk Tea,Milk Tea,1,110,45,0,Instagram
+ORD0455,2026-03-28,Silom,Matcha Milk Tea,Milk Tea,1,110,45,0,Facebook
+ORD0456,2026-03-28,Bang Na,Peach Tea,Fruit Tea,6,85,28,0,Instagram
+ORD0457,2026-03-28,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,15,Facebook
+ORD0458,2026-03-28,On Nut,Matcha Milk Tea,Milk Tea,2,110,45,0,LINE
+ORD0459,2026-03-29,Silom,Passion Fruit Tea,Fruit Tea,4,90,30,0,Walk-in
+ORD0460,2026-03-29,On Nut,Peach Tea,Fruit Tea,2,85,28,20,LINE
+ORD0461,2026-03-29,On Nut,Latte,Coffee,6,95,38,20,LINE
+ORD0462,2026-03-29,Silom,Latte,Coffee,1,95,38,0,Walk-in
+ORD0463,2026-03-30,Silom,Classic Milk Tea,Milk Tea,1,85,32,5,TikTok
+ORD0464,2026-03-30,Silom,Matcha Milk Tea,Milk Tea,1,110,45,0,LINE
+ORD0465,2026-03-30,On Nut,Latte,Coffee,5,95,38,0,LINE
+ORD0466,2026-03-30,Siam,Passion Fruit Tea,Fruit Tea,2,90,30,10,Walk-in
+ORD0467,2026-03-30,Silom,Latte,Coffee,6,95,38,0,TikTok
+ORD0468,2026-03-31,Asok,Chocolate Cookie,Snacks,5,45,18,0,Walk-in
+ORD0469,2026-03-31,Siam,Peach Tea,Fruit Tea,1,85,28,0,Instagram
+ORD0470,2026-03-31,Asok,Peach Tea,Fruit Tea,4,85,28,15,Facebook
+ORD0471,2026-04-01,On Nut,Latte,Coffee,4,95,38,0,Walk-in
+ORD0472,2026-04-01,Silom,Latte,Coffee,6,95,38,5,TikTok
+ORD0473,2026-04-01,Silom,Peach Tea,Fruit Tea,3,85,28,5,Facebook
+ORD0474,2026-04-01,On Nut,Americano,Coffee,4,75,25,0,Facebook
+ORD0475,2026-04-01,Bang Na,Croissant,Snacks,4,65,28,0,Walk-in
+ORD0476,2026-04-01,On Nut,Brown Sugar Milk Tea,Milk Tea,3,105,42,10,TikTok
+ORD0477,2026-04-01,Siam,Passion Fruit Tea,Fruit Tea,3,90,30,0,Facebook
+ORD0478,2026-04-01,Bang Na,Chocolate Cookie,Snacks,5,45,18,0,LINE
+ORD0479,2026-04-02,Bang Na,Brown Sugar Milk Tea,Milk Tea,1,105,42,0,Instagram
+ORD0480,2026-04-02,Silom,Americano,Coffee,3,75,25,10,Instagram
+ORD0481,2026-04-02,On Nut,Croissant,Snacks,5,65,28,0,LINE
+ORD0482,2026-04-02,Bang Na,Croissant,Snacks,6,65,28,10,Instagram
+ORD0483,2026-04-02,Asok,Matcha Milk Tea,Milk Tea,5,110,45,0,Facebook
+ORD0484,2026-04-02,Siam,Classic Milk Tea,Milk Tea,6,85,32,15,LINE
+ORD0485,2026-04-02,Bang Na,Americano,Coffee,6,75,25,0,TikTok
+ORD0486,2026-04-03,Bang Na,Chocolate Cookie,Snacks,1,45,18,10,TikTok
+ORD0487,2026-04-03,Silom,Matcha Milk Tea,Milk Tea,3,110,45,0,Walk-in
+ORD0488,2026-04-03,Silom,Classic Milk Tea,Milk Tea,4,85,32,0,TikTok
+ORD0489,2026-04-03,Bang Na,Croissant,Snacks,6,65,28,0,Walk-in
+ORD0490,2026-04-04,Siam,Brown Sugar Milk Tea,Milk Tea,3,105,42,10,Facebook
+ORD0491,2026-04-04,Bang Na,Croissant,Snacks,6,65,28,10,Walk-in
+ORD0492,2026-04-05,Silom,Americano,Coffee,1,75,25,20,Facebook
+ORD0493,2026-04-05,Siam,Croissant,Snacks,4,65,28,0,Instagram
+ORD0494,2026-04-05,Siam,Matcha Milk Tea,Milk Tea,6,110,45,0,Walk-in
+ORD0495,2026-04-05,Siam,Peach Tea,Fruit Tea,4,85,28,15,Walk-in
+ORD0496,2026-04-06,Bang Na,Chocolate Cookie,Snacks,5,45,18,0,TikTok
+ORD0497,2026-04-06,Bang Na,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,Instagram
+ORD0498,2026-04-06,Bang Na,Classic Milk Tea,Milk Tea,2,85,32,5,Walk-in
+ORD0499,2026-04-06,Bang Na,Classic Milk Tea,Milk Tea,5,85,32,20,Facebook
+ORD0500,2026-04-06,On Nut,Chocolate Cookie,Snacks,1,45,18,15,TikTok
+ORD0501,2026-04-07,Bang Na,Americano,Coffee,4,75,25,0,Walk-in
+ORD0502,2026-04-07,Siam,Classic Milk Tea,Milk Tea,1,85,32,0,Facebook
+ORD0503,2026-04-07,Silom,Americano,Coffee,1,75,25,10,Instagram
+ORD0504,2026-04-07,On Nut,Matcha Milk Tea,Milk Tea,4,110,45,0,Walk-in
+ORD0505,2026-04-07,Silom,Passion Fruit Tea,Fruit Tea,5,90,30,5,TikTok
+ORD0506,2026-04-08,Silom,Brown Sugar Milk Tea,Milk Tea,2,105,42,15,Walk-in
+ORD0507,2026-04-08,On Nut,Croissant,Snacks,4,65,28,10,Facebook
+ORD0508,2026-04-08,Silom,Chocolate Cookie,Snacks,3,45,18,10,Facebook
+ORD0509,2026-04-08,On Nut,Chocolate Cookie,Snacks,1,45,18,15,Facebook
+ORD0510,2026-04-08,Bang Na,Passion Fruit Tea,Fruit Tea,4,90,30,10,Walk-in
+ORD0511,2026-04-08,Siam,Classic Milk Tea,Milk Tea,6,85,32,15,Walk-in
+ORD0512,2026-04-08,On Nut,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,Instagram
+ORD0513,2026-04-09,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,5,Facebook
+ORD0514,2026-04-09,Siam,Passion Fruit Tea,Fruit Tea,6,90,30,0,LINE
+ORD0515,2026-04-09,Siam,Matcha Milk Tea,Milk Tea,4,110,45,0,Walk-in
+ORD0516,2026-04-09,Asok,Passion Fruit Tea,Fruit Tea,1,90,30,0,LINE
+ORD0517,2026-04-09,On Nut,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,LINE
+ORD0518,2026-04-10,On Nut,Classic Milk Tea,Milk Tea,2,85,32,0,Walk-in
+ORD0519,2026-04-10,Bang Na,Matcha Milk Tea,Milk Tea,5,110,45,0,TikTok
+ORD0520,2026-04-10,Asok,Passion Fruit Tea,Fruit Tea,4,90,30,5,Walk-in
+ORD0521,2026-04-10,Bang Na,Chocolate Cookie,Snacks,6,45,18,0,Facebook
+ORD0522,2026-04-10,Asok,Passion Fruit Tea,Fruit Tea,5,90,30,15,Walk-in
+ORD0523,2026-04-10,On Nut,Passion Fruit Tea,Fruit Tea,5,90,30,0,Instagram
+ORD0524,2026-04-10,Bang Na,Latte,Coffee,4,95,38,0,TikTok
+ORD0525,2026-04-11,Siam,Peach Tea,Fruit Tea,6,85,28,10,Walk-in
+ORD0526,2026-04-11,Bang Na,Passion Fruit Tea,Fruit Tea,3,90,30,0,Walk-in
+ORD0527,2026-04-11,Siam,Chocolate Cookie,Snacks,5,45,18,5,Walk-in
+ORD0528,2026-04-11,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,Walk-in
+ORD0529,2026-04-11,On Nut,Peach Tea,Fruit Tea,2,85,28,0,Facebook
+ORD0530,2026-04-11,Asok,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0531,2026-04-11,Siam,Passion Fruit Tea,Fruit Tea,2,90,30,0,TikTok
+ORD0532,2026-04-12,On Nut,Americano,Coffee,2,75,25,10,Instagram
+ORD0533,2026-04-12,Asok,Chocolate Cookie,Snacks,4,45,18,15,Instagram
+ORD0534,2026-04-12,On Nut,Peach Tea,Fruit Tea,3,85,28,0,Walk-in
+ORD0535,2026-04-12,Silom,Classic Milk Tea,Milk Tea,2,85,32,5,LINE
+ORD0536,2026-04-12,Siam,Chocolate Cookie,Snacks,1,45,18,0,Facebook
+ORD0537,2026-04-12,Siam,Americano,Coffee,4,75,25,0,Walk-in
+ORD0538,2026-04-12,Silom,Classic Milk Tea,Milk Tea,2,85,32,0,Instagram
+ORD0539,2026-04-13,Siam,Passion Fruit Tea,Fruit Tea,1,90,30,10,Walk-in
+ORD0540,2026-04-13,Bang Na,Peach Tea,Fruit Tea,3,85,28,10,TikTok
+ORD0541,2026-04-13,Bang Na,Americano,Coffee,4,75,25,0,Walk-in
+ORD0542,2026-04-13,Siam,Matcha Milk Tea,Milk Tea,2,110,45,10,Facebook
+ORD0543,2026-04-13,On Nut,Croissant,Snacks,5,65,28,0,Facebook
+ORD0544,2026-04-13,Siam,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0545,2026-04-13,Silom,Peach Tea,Fruit Tea,2,85,28,0,TikTok
+ORD0546,2026-04-13,Asok,Chocolate Cookie,Snacks,4,45,18,0,Facebook
+ORD0547,2026-04-14,Siam,Americano,Coffee,3,75,25,0,Instagram
+ORD0548,2026-04-14,On Nut,Americano,Coffee,5,75,25,0,TikTok
+ORD0549,2026-04-14,Bang Na,Croissant,Snacks,1,65,28,0,Walk-in
+ORD0550,2026-04-14,Asok,Americano,Coffee,2,75,25,0,Walk-in
+ORD0551,2026-04-15,Siam,Croissant,Snacks,2,65,28,10,Walk-in
+ORD0552,2026-04-15,On Nut,Chocolate Cookie,Snacks,3,45,18,10,Walk-in
+ORD0553,2026-04-15,Bang Na,Croissant,Snacks,2,65,28,15,Walk-in
+ORD0554,2026-04-15,Siam,Peach Tea,Fruit Tea,5,85,28,15,Walk-in
+ORD0555,2026-04-16,Asok,Matcha Milk Tea,Milk Tea,6,110,45,15,Instagram
+ORD0556,2026-04-16,On Nut,Latte,Coffee,2,95,38,15,Walk-in
+ORD0557,2026-04-16,Asok,Matcha Milk Tea,Milk Tea,6,110,45,0,Walk-in
+ORD0558,2026-04-16,Asok,Americano,Coffee,2,75,25,0,Walk-in
+ORD0559,2026-04-16,On Nut,Passion Fruit Tea,Fruit Tea,6,90,30,0,Instagram
+ORD0560,2026-04-16,Siam,Croissant,Snacks,4,65,28,0,Facebook
+ORD0561,2026-04-16,Siam,Chocolate Cookie,Snacks,3,45,18,0,LINE
+ORD0562,2026-04-17,On Nut,Latte,Coffee,3,95,38,5,Walk-in
+ORD0563,2026-04-17,Bang Na,Brown Sugar Milk Tea,Milk Tea,3,105,42,10,Walk-in
+ORD0564,2026-04-17,Asok,Croissant,Snacks,1,65,28,5,Facebook
+ORD0565,2026-04-18,Siam,Matcha Milk Tea,Milk Tea,3,110,45,0,Facebook
+ORD0566,2026-04-18,Asok,Passion Fruit Tea,Fruit Tea,1,90,30,0,Walk-in
+ORD0567,2026-04-18,Silom,Passion Fruit Tea,Fruit Tea,6,90,30,15,Instagram
+ORD0568,2026-04-19,Siam,Latte,Coffee,3,95,38,15,Instagram
+ORD0569,2026-04-19,Bang Na,Chocolate Cookie,Snacks,3,45,18,15,Walk-in
+ORD0570,2026-04-19,Siam,Peach Tea,Fruit Tea,6,85,28,0,Instagram
+ORD0571,2026-04-19,Asok,Croissant,Snacks,5,65,28,0,Walk-in
+ORD0572,2026-04-19,On Nut,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0573,2026-04-19,Bang Na,Chocolate Cookie,Snacks,3,45,18,15,Instagram
+ORD0574,2026-04-19,Bang Na,Peach Tea,Fruit Tea,3,85,28,15,Facebook
+ORD0575,2026-04-19,Bang Na,Matcha Milk Tea,Milk Tea,1,110,45,5,Facebook
+ORD0576,2026-04-19,Silom,Americano,Coffee,3,75,25,0,Walk-in
+ORD0577,2026-04-20,On Nut,Peach Tea,Fruit Tea,4,85,28,10,Walk-in
+ORD0578,2026-04-20,Asok,Americano,Coffee,6,75,25,10,Walk-in
+ORD0579,2026-04-20,Asok,Croissant,Snacks,1,65,28,0,Walk-in
+ORD0580,2026-04-20,Bang Na,Matcha Milk Tea,Milk Tea,1,110,45,0,Walk-in
+ORD0581,2026-04-20,Bang Na,Latte,Coffee,2,95,38,5,LINE
+ORD0582,2026-04-20,Siam,Americano,Coffee,4,75,25,15,Facebook
+ORD0583,2026-04-21,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,10,Walk-in
+ORD0584,2026-04-21,On Nut,Classic Milk Tea,Milk Tea,2,85,32,15,Instagram
+ORD0585,2026-04-21,Bang Na,Croissant,Snacks,3,65,28,0,Instagram
+ORD0586,2026-04-22,Bang Na,Passion Fruit Tea,Fruit Tea,3,90,30,0,Walk-in
+ORD0587,2026-04-22,On Nut,Peach Tea,Fruit Tea,1,85,28,10,Instagram
+ORD0588,2026-04-22,On Nut,Croissant,Snacks,1,65,28,0,TikTok
+ORD0589,2026-04-22,Siam,Americano,Coffee,3,75,25,15,Facebook
+ORD0590,2026-04-23,On Nut,Latte,Coffee,6,95,38,10,Instagram
+ORD0591,2026-04-23,Silom,Croissant,Snacks,6,65,28,0,Walk-in
+ORD0592,2026-04-23,Siam,Peach Tea,Fruit Tea,5,85,28,5,Walk-in
+ORD0593,2026-04-23,On Nut,Americano,Coffee,6,75,25,0,Walk-in
+ORD0594,2026-04-23,Siam,Matcha Milk Tea,Milk Tea,5,110,45,10,Walk-in
+ORD0595,2026-04-23,Asok,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0596,2026-04-23,Silom,Matcha Milk Tea,Milk Tea,3,110,45,0,LINE
+ORD0597,2026-04-23,Asok,Peach Tea,Fruit Tea,3,85,28,0,TikTok
+ORD0598,2026-04-23,Bang Na,Peach Tea,Fruit Tea,1,85,28,0,Facebook
+ORD0599,2026-04-23,On Nut,Brown Sugar Milk Tea,Milk Tea,2,105,42,15,Instagram
+ORD0600,2026-04-24,Bang Na,Chocolate Cookie,Snacks,5,45,18,5,Facebook
+ORD0601,2026-04-24,Bang Na,Passion Fruit Tea,Fruit Tea,5,90,30,0,Walk-in
+ORD0602,2026-04-24,Asok,Classic Milk Tea,Milk Tea,6,85,32,0,Facebook
+ORD0603,2026-04-24,On Nut,Classic Milk Tea,Milk Tea,6,85,32,0,TikTok
+ORD0604,2026-04-24,Silom,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,LINE
+ORD0605,2026-04-24,Siam,Latte,Coffee,6,95,38,0,Facebook
+ORD0606,2026-04-24,Silom,Matcha Milk Tea,Milk Tea,3,110,45,20,Instagram
+ORD0607,2026-04-24,Bang Na,Classic Milk Tea,Milk Tea,6,85,32,0,Walk-in
+ORD0608,2026-04-24,Bang Na,Chocolate Cookie,Snacks,5,45,18,0,LINE
+ORD0609,2026-04-25,Asok,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0610,2026-04-25,Asok,Croissant,Snacks,5,65,28,0,Walk-in
+ORD0611,2026-04-25,On Nut,Americano,Coffee,4,75,25,0,Walk-in
+ORD0612,2026-04-25,Asok,Matcha Milk Tea,Milk Tea,1,110,45,15,Walk-in
+ORD0613,2026-04-25,On Nut,Passion Fruit Tea,Fruit Tea,3,90,30,0,Walk-in
+ORD0614,2026-04-25,On Nut,Croissant,Snacks,1,65,28,15,Walk-in
+ORD0615,2026-04-25,Bang Na,Classic Milk Tea,Milk Tea,1,85,32,10,Walk-in
+ORD0616,2026-04-25,Silom,Americano,Coffee,5,75,25,15,Facebook
+ORD0617,2026-04-25,Asok,Latte,Coffee,3,95,38,0,Walk-in
+ORD0618,2026-04-26,Siam,Passion Fruit Tea,Fruit Tea,4,90,30,0,Walk-in
+ORD0619,2026-04-26,Silom,Americano,Coffee,1,75,25,10,Facebook
+ORD0620,2026-04-26,On Nut,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Facebook
+ORD0621,2026-04-26,Asok,Croissant,Snacks,6,65,28,10,Walk-in
+ORD0622,2026-04-26,Silom,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Walk-in
+ORD0623,2026-04-26,Asok,Americano,Coffee,6,75,25,5,Facebook
+ORD0624,2026-04-26,Bang Na,Matcha Milk Tea,Milk Tea,4,110,45,15,Walk-in
+ORD0625,2026-04-26,Siam,Brown Sugar Milk Tea,Milk Tea,1,105,42,0,TikTok
+ORD0626,2026-04-27,Silom,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,Walk-in
+ORD0627,2026-04-27,Asok,Croissant,Snacks,1,65,28,5,Walk-in
+ORD0628,2026-04-27,Siam,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0629,2026-04-27,Bang Na,Passion Fruit Tea,Fruit Tea,2,90,30,0,TikTok
+ORD0630,2026-04-27,Silom,Chocolate Cookie,Snacks,2,45,18,10,LINE
+ORD0631,2026-04-28,Asok,Croissant,Snacks,2,65,28,0,Walk-in
+ORD0632,2026-04-28,Silom,Croissant,Snacks,5,65,28,10,Walk-in
+ORD0633,2026-04-28,On Nut,Matcha Milk Tea,Milk Tea,3,110,45,0,Walk-in
+ORD0634,2026-04-28,Silom,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,Facebook
+ORD0635,2026-04-28,Siam,Latte,Coffee,6,95,38,15,LINE
+ORD0636,2026-04-28,Bang Na,Croissant,Snacks,2,65,28,10,TikTok
+ORD0637,2026-04-29,Silom,Brown Sugar Milk Tea,Milk Tea,6,105,42,0,Walk-in
+ORD0638,2026-04-29,Bang Na,Matcha Milk Tea,Milk Tea,4,110,45,0,Walk-in
+ORD0639,2026-04-29,On Nut,Matcha Milk Tea,Milk Tea,3,110,45,5,Walk-in
+ORD0640,2026-04-29,On Nut,Peach Tea,Fruit Tea,6,85,28,10,Walk-in
+ORD0641,2026-04-29,On Nut,Americano,Coffee,3,75,25,5,Instagram
+ORD0642,2026-04-29,Asok,Brown Sugar Milk Tea,Milk Tea,4,105,42,10,TikTok
+ORD0643,2026-04-30,Siam,Latte,Coffee,3,95,38,0,Instagram
+ORD0644,2026-04-30,Bang Na,Latte,Coffee,6,95,38,0,LINE
+ORD0645,2026-04-30,Bang Na,Croissant,Snacks,3,65,28,10,LINE
+ORD0646,2026-04-30,Silom,Classic Milk Tea,Milk Tea,4,85,32,0,Instagram
+ORD0647,2026-05-01,Bang Na,Americano,Coffee,1,75,25,10,Walk-in
+ORD0648,2026-05-01,Asok,Matcha Milk Tea,Milk Tea,2,110,45,0,TikTok
+ORD0649,2026-05-01,On Nut,Chocolate Cookie,Snacks,1,45,18,0,Walk-in
+ORD0650,2026-05-01,Siam,Latte,Coffee,5,95,38,10,Instagram
+ORD0651,2026-05-01,Asok,Classic Milk Tea,Milk Tea,1,85,32,0,Walk-in
+ORD0652,2026-05-01,Asok,Americano,Coffee,4,75,25,10,TikTok
+ORD0653,2026-05-01,Asok,Brown Sugar Milk Tea,Milk Tea,2,105,42,0,Instagram
+ORD0654,2026-05-01,On Nut,Chocolate Cookie,Snacks,2,45,18,0,Facebook
+ORD0655,2026-05-02,Silom,Peach Tea,Fruit Tea,6,85,28,5,Facebook
+ORD0656,2026-05-02,Siam,Americano,Coffee,2,75,25,10,Walk-in
+ORD0657,2026-05-02,Asok,Classic Milk Tea,Milk Tea,2,85,32,10,Facebook
+ORD0658,2026-05-02,Asok,Chocolate Cookie,Snacks,6,45,18,15,Facebook
+ORD0659,2026-05-02,Asok,Brown Sugar Milk Tea,Milk Tea,5,105,42,15,Walk-in
+ORD0660,2026-05-02,Silom,Chocolate Cookie,Snacks,6,45,18,20,Walk-in
+ORD0661,2026-05-03,Siam,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,TikTok
+ORD0662,2026-05-03,Bang Na,Classic Milk Tea,Milk Tea,3,85,32,0,Walk-in
+ORD0663,2026-05-04,On Nut,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0664,2026-05-04,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,0,Walk-in
+ORD0665,2026-05-04,Bang Na,Croissant,Snacks,2,65,28,0,Walk-in
+ORD0666,2026-05-04,Silom,Peach Tea,Fruit Tea,3,85,28,10,Walk-in
+ORD0667,2026-05-04,On Nut,Brown Sugar Milk Tea,Milk Tea,4,105,42,15,Instagram
+ORD0668,2026-05-04,On Nut,Croissant,Snacks,1,65,28,10,Walk-in
+ORD0669,2026-05-05,Silom,Croissant,Snacks,2,65,28,0,Walk-in
+ORD0670,2026-05-05,Bang Na,Americano,Coffee,4,75,25,5,Walk-in
+ORD0671,2026-05-05,Asok,Croissant,Snacks,3,65,28,10,Facebook
+ORD0672,2026-05-05,Silom,Croissant,Snacks,3,65,28,0,Walk-in
+ORD0673,2026-05-05,On Nut,Americano,Coffee,3,75,25,10,Instagram
+ORD0674,2026-05-05,Bang Na,Matcha Milk Tea,Milk Tea,4,110,45,5,Walk-in
+ORD0675,2026-05-06,Silom,Chocolate Cookie,Snacks,1,45,18,5,Walk-in
+ORD0676,2026-05-06,Silom,Americano,Coffee,1,75,25,15,Walk-in
+ORD0677,2026-05-06,Silom,Matcha Milk Tea,Milk Tea,4,110,45,10,Facebook
+ORD0678,2026-05-06,On Nut,Latte,Coffee,4,95,38,10,TikTok
+ORD0679,2026-05-06,Asok,Peach Tea,Fruit Tea,6,85,28,15,Walk-in
+ORD0680,2026-05-06,Siam,Croissant,Snacks,3,65,28,10,Walk-in
+ORD0681,2026-05-07,Siam,Matcha Milk Tea,Milk Tea,4,110,45,5,Facebook
+ORD0682,2026-05-08,Siam,Croissant,Snacks,1,65,28,0,Facebook
+ORD0683,2026-05-08,Silom,Latte,Coffee,3,95,38,20,TikTok
+ORD0684,2026-05-08,Bang Na,Brown Sugar Milk Tea,Milk Tea,1,105,42,10,Facebook
+ORD0685,2026-05-08,On Nut,Peach Tea,Fruit Tea,3,85,28,0,Facebook
+ORD0686,2026-05-08,Silom,Classic Milk Tea,Milk Tea,6,85,32,0,Instagram
+ORD0687,2026-05-08,Asok,Croissant,Snacks,5,65,28,0,Instagram
+ORD0688,2026-05-08,Silom,Matcha Milk Tea,Milk Tea,6,110,45,0,LINE
+ORD0689,2026-05-08,On Nut,Peach Tea,Fruit Tea,2,85,28,0,LINE
+ORD0690,2026-05-08,Asok,Latte,Coffee,2,95,38,5,TikTok
+ORD0691,2026-05-08,Siam,Classic Milk Tea,Milk Tea,4,85,32,0,Facebook
+ORD0692,2026-05-08,Asok,Croissant,Snacks,5,65,28,10,Facebook
+ORD0693,2026-05-09,On Nut,Classic Milk Tea,Milk Tea,4,85,32,0,Walk-in
+ORD0694,2026-05-09,Siam,Croissant,Snacks,6,65,28,5,Walk-in
+ORD0695,2026-05-09,On Nut,Chocolate Cookie,Snacks,3,45,18,10,TikTok
+ORD0696,2026-05-09,Bang Na,Chocolate Cookie,Snacks,1,45,18,0,LINE
+ORD0697,2026-05-09,Siam,Peach Tea,Fruit Tea,2,85,28,20,Walk-in
+ORD0698,2026-05-10,Bang Na,Chocolate Cookie,Snacks,2,45,18,0,Facebook
+ORD0699,2026-05-10,Siam,Classic Milk Tea,Milk Tea,3,85,32,0,Walk-in
+ORD0700,2026-05-10,Asok,Matcha Milk Tea,Milk Tea,2,110,45,5,Walk-in
+ORD0701,2026-05-11,Asok,Chocolate Cookie,Snacks,2,45,18,0,Walk-in
+ORD0702,2026-05-11,Asok,Latte,Coffee,2,95,38,15,TikTok
+ORD0703,2026-05-11,Silom,Brown Sugar Milk Tea,Milk Tea,6,105,42,10,Walk-in
+ORD0704,2026-05-11,Bang Na,Peach Tea,Fruit Tea,5,85,28,0,Facebook
+ORD0705,2026-05-11,Bang Na,Matcha Milk Tea,Milk Tea,3,110,45,10,Walk-in
+ORD0706,2026-05-11,Siam,Croissant,Snacks,2,65,28,15,Walk-in
+ORD0707,2026-05-11,Silom,Peach Tea,Fruit Tea,2,85,28,0,Walk-in
+ORD0708,2026-05-11,Asok,Peach Tea,Fruit Tea,4,85,28,0,Walk-in
+ORD0709,2026-05-11,Asok,Chocolate Cookie,Snacks,6,45,18,0,Facebook
+ORD0710,2026-05-12,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,0,TikTok
+ORD0711,2026-05-12,On Nut,Croissant,Snacks,4,65,28,10,Facebook
+ORD0712,2026-05-12,On Nut,Croissant,Snacks,4,65,28,0,Walk-in
+ORD0713,2026-05-12,Silom,Latte,Coffee,2,95,38,10,Facebook
+ORD0714,2026-05-12,Bang Na,Croissant,Snacks,1,65,28,0,Facebook
+ORD0715,2026-05-12,Bang Na,Matcha Milk Tea,Milk Tea,4,110,45,10,Walk-in
+ORD0716,2026-05-12,Siam,Brown Sugar Milk Tea,Milk Tea,2,105,42,20,Walk-in
+ORD0717,2026-05-12,Asok,Passion Fruit Tea,Fruit Tea,4,90,30,15,Walk-in
+ORD0718,2026-05-12,Asok,Croissant,Snacks,2,65,28,0,TikTok
+ORD0719,2026-05-13,Bang Na,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,Walk-in
+ORD0720,2026-05-13,Siam,Brown Sugar Milk Tea,Milk Tea,2,105,42,5,TikTok
+ORD0721,2026-05-13,Siam,Passion Fruit Tea,Fruit Tea,4,90,30,10,Instagram
+ORD0722,2026-05-13,Bang Na,Passion Fruit Tea,Fruit Tea,6,90,30,15,Facebook
+ORD0723,2026-05-14,Silom,Peach Tea,Fruit Tea,2,85,28,20,Walk-in
+ORD0724,2026-05-14,Silom,Peach Tea,Fruit Tea,3,85,28,0,Facebook
+ORD0725,2026-05-14,Asok,Classic Milk Tea,Milk Tea,5,85,32,5,Walk-in
+ORD0726,2026-05-15,Silom,Passion Fruit Tea,Fruit Tea,4,90,30,5,Walk-in
+ORD0727,2026-05-15,Silom,Chocolate Cookie,Snacks,5,45,18,15,Walk-in
+ORD0728,2026-05-15,Bang Na,Chocolate Cookie,Snacks,3,45,18,0,Facebook
+ORD0729,2026-05-15,Siam,Passion Fruit Tea,Fruit Tea,5,90,30,10,Walk-in
+ORD0730,2026-05-16,On Nut,Croissant,Snacks,5,65,28,0,Instagram
+ORD0731,2026-05-16,Asok,Passion Fruit Tea,Fruit Tea,2,90,30,0,Walk-in
+ORD0732,2026-05-16,Siam,Classic Milk Tea,Milk Tea,3,85,32,10,Walk-in
+ORD0733,2026-05-16,On Nut,Classic Milk Tea,Milk Tea,1,85,32,0,Walk-in
+ORD0734,2026-05-17,Asok,Croissant,Snacks,1,65,28,20,TikTok
+ORD0735,2026-05-17,Siam,Brown Sugar Milk Tea,Milk Tea,6,105,42,5,TikTok
+ORD0736,2026-05-17,Siam,Passion Fruit Tea,Fruit Tea,6,90,30,0,Instagram
+ORD0737,2026-05-17,Siam,Croissant,Snacks,5,65,28,5,Facebook
+ORD0738,2026-05-17,On Nut,Peach Tea,Fruit Tea,3,85,28,10,Instagram
+ORD0739,2026-05-17,Siam,Matcha Milk Tea,Milk Tea,3,110,45,0,LINE
+ORD0740,2026-05-18,On Nut,Peach Tea,Fruit Tea,1,85,28,10,Walk-in
+ORD0741,2026-05-18,Silom,Latte,Coffee,1,95,38,10,Facebook
+ORD0742,2026-05-19,Bang Na,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0743,2026-05-19,Siam,Brown Sugar Milk Tea,Milk Tea,1,105,42,10,Instagram
+ORD0744,2026-05-19,Asok,Passion Fruit Tea,Fruit Tea,3,90,30,0,Walk-in
+ORD0745,2026-05-19,Silom,Matcha Milk Tea,Milk Tea,2,110,45,0,Instagram
+ORD0746,2026-05-19,Silom,Americano,Coffee,6,75,25,0,Walk-in
+ORD0747,2026-05-19,Siam,Croissant,Snacks,2,65,28,15,LINE
+ORD0748,2026-05-19,Silom,Chocolate Cookie,Snacks,6,45,18,15,Walk-in
+ORD0749,2026-05-19,Bang Na,Brown Sugar Milk Tea,Milk Tea,1,105,42,10,Facebook
+ORD0750,2026-05-19,Bang Na,Americano,Coffee,4,75,25,0,LINE
+ORD0751,2026-05-20,Asok,Latte,Coffee,5,95,38,10,Instagram
+ORD0752,2026-05-20,Siam,Americano,Coffee,3,75,25,5,Facebook
+ORD0753,2026-05-20,On Nut,Peach Tea,Fruit Tea,4,85,28,10,Facebook
+ORD0754,2026-05-20,On Nut,Passion Fruit Tea,Fruit Tea,6,90,30,20,Instagram
+ORD0755,2026-05-20,Asok,Passion Fruit Tea,Fruit Tea,2,90,30,10,Walk-in
+ORD0756,2026-05-20,Bang Na,Passion Fruit Tea,Fruit Tea,1,90,30,5,Instagram
+ORD0757,2026-05-20,On Nut,Croissant,Snacks,2,65,28,5,Walk-in
+ORD0758,2026-05-21,Siam,Peach Tea,Fruit Tea,6,85,28,15,Walk-in
+ORD0759,2026-05-21,Siam,Classic Milk Tea,Milk Tea,5,85,32,0,Walk-in
+ORD0760,2026-05-22,Siam,Croissant,Snacks,5,65,28,0,Instagram
+ORD0761,2026-05-22,On Nut,Americano,Coffee,4,75,25,10,Walk-in
+ORD0762,2026-05-22,Asok,Peach Tea,Fruit Tea,1,85,28,20,Walk-in
+ORD0763,2026-05-22,On Nut,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0764,2026-05-22,Bang Na,Peach Tea,Fruit Tea,6,85,28,0,Facebook
+ORD0765,2026-05-22,Silom,Brown Sugar Milk Tea,Milk Tea,4,105,42,5,Walk-in
+ORD0766,2026-05-22,Asok,Americano,Coffee,6,75,25,10,TikTok
+ORD0767,2026-05-22,Bang Na,Peach Tea,Fruit Tea,5,85,28,15,Walk-in
+ORD0768,2026-05-23,On Nut,Peach Tea,Fruit Tea,4,85,28,10,TikTok
+ORD0769,2026-05-23,Asok,Classic Milk Tea,Milk Tea,4,85,32,15,TikTok
+ORD0770,2026-05-23,Silom,Croissant,Snacks,2,65,28,0,Facebook
+ORD0771,2026-05-24,Bang Na,Passion Fruit Tea,Fruit Tea,5,90,30,10,Walk-in
+ORD0772,2026-05-24,Bang Na,Matcha Milk Tea,Milk Tea,3,110,45,0,Facebook
+ORD0773,2026-05-24,On Nut,Passion Fruit Tea,Fruit Tea,6,90,30,0,Instagram
+ORD0774,2026-05-24,Siam,Classic Milk Tea,Milk Tea,5,85,32,20,Walk-in
+ORD0775,2026-05-24,On Nut,Matcha Milk Tea,Milk Tea,2,110,45,15,Facebook
+ORD0776,2026-05-24,Bang Na,Croissant,Snacks,6,65,28,0,TikTok
+ORD0777,2026-05-24,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,15,Instagram
+ORD0778,2026-05-24,Silom,Chocolate Cookie,Snacks,3,45,18,10,LINE
+ORD0779,2026-05-24,Asok,Latte,Coffee,1,95,38,0,Instagram
+ORD0780,2026-05-25,On Nut,Matcha Milk Tea,Milk Tea,4,110,45,10,LINE
+ORD0781,2026-05-25,Bang Na,Croissant,Snacks,6,65,28,15,TikTok
+ORD0782,2026-05-25,Asok,Matcha Milk Tea,Milk Tea,4,110,45,0,LINE
+ORD0783,2026-05-25,Silom,Chocolate Cookie,Snacks,4,45,18,5,TikTok
+ORD0784,2026-05-25,Bang Na,Croissant,Snacks,6,65,28,10,Facebook
+ORD0785,2026-05-26,Siam,Peach Tea,Fruit Tea,2,85,28,0,LINE
+ORD0786,2026-05-26,Silom,Passion Fruit Tea,Fruit Tea,2,90,30,15,Walk-in
+ORD0787,2026-05-26,Bang Na,Matcha Milk Tea,Milk Tea,4,110,45,15,Facebook
+ORD0788,2026-05-26,Bang Na,Classic Milk Tea,Milk Tea,6,85,32,10,Facebook
+ORD0789,2026-05-26,Siam,Croissant,Snacks,3,65,28,0,Walk-in
+ORD0790,2026-05-26,Asok,Passion Fruit Tea,Fruit Tea,5,90,30,10,TikTok
+ORD0791,2026-05-26,Siam,Americano,Coffee,3,75,25,0,Facebook
+ORD0792,2026-05-27,On Nut,Croissant,Snacks,1,65,28,15,Walk-in
+ORD0793,2026-05-27,Silom,Croissant,Snacks,1,65,28,0,Walk-in
+ORD0794,2026-05-27,On Nut,Americano,Coffee,1,75,25,10,Walk-in
+ORD0795,2026-05-27,Silom,Classic Milk Tea,Milk Tea,4,85,32,15,TikTok
+ORD0796,2026-05-27,Bang Na,Croissant,Snacks,1,65,28,0,Walk-in
+ORD0797,2026-05-27,Siam,Peach Tea,Fruit Tea,6,85,28,0,Facebook
+ORD0798,2026-05-27,Siam,Matcha Milk Tea,Milk Tea,6,110,45,0,LINE
+ORD0799,2026-05-27,On Nut,Americano,Coffee,5,75,25,0,LINE
+ORD0800,2026-05-27,Asok,Peach Tea,Fruit Tea,5,85,28,5,LINE
+ORD0801,2026-05-28,Asok,Classic Milk Tea,Milk Tea,6,85,32,15,Walk-in
+ORD0802,2026-05-28,Silom,Chocolate Cookie,Snacks,4,45,18,10,Walk-in
+ORD0803,2026-05-28,On Nut,Peach Tea,Fruit Tea,5,85,28,0,TikTok
+ORD0804,2026-05-28,Asok,Brown Sugar Milk Tea,Milk Tea,4,105,42,10,TikTok
+ORD0805,2026-05-28,On Nut,Peach Tea,Fruit Tea,4,85,28,0,Walk-in
+ORD0806,2026-05-29,Siam,Croissant,Snacks,3,65,28,20,Facebook
+ORD0807,2026-05-29,On Nut,Peach Tea,Fruit Tea,1,85,28,10,Walk-in
+ORD0808,2026-05-29,Silom,Peach Tea,Fruit Tea,1,85,28,0,Facebook
+ORD0809,2026-05-29,Bang Na,Chocolate Cookie,Snacks,6,45,18,0,Facebook
+ORD0810,2026-05-29,On Nut,Passion Fruit Tea,Fruit Tea,1,90,30,20,Instagram
+ORD0811,2026-05-29,Siam,Chocolate Cookie,Snacks,2,45,18,20,Walk-in
+ORD0812,2026-05-30,On Nut,Chocolate Cookie,Snacks,1,45,18,15,Facebook
+ORD0813,2026-05-30,Bang Na,Croissant,Snacks,1,65,28,10,Facebook
+ORD0814,2026-05-30,On Nut,Matcha Milk Tea,Milk Tea,1,110,45,0,Facebook
+ORD0815,2026-05-30,Asok,Passion Fruit Tea,Fruit Tea,4,90,30,10,Instagram
+ORD0816,2026-05-31,Bang Na,Classic Milk Tea,Milk Tea,1,85,32,0,TikTok
+ORD0817,2026-05-31,Asok,Americano,Coffee,1,75,25,0,TikTok
+ORD0818,2026-05-31,Siam,Matcha Milk Tea,Milk Tea,2,110,45,10,Facebook
+ORD0819,2026-05-31,Asok,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,LINE
+ORD0820,2026-06-01,Siam,Chocolate Cookie,Snacks,1,45,18,15,Facebook
+ORD0821,2026-06-01,Asok,Chocolate Cookie,Snacks,4,45,18,0,Walk-in
+ORD0822,2026-06-01,Siam,Classic Milk Tea,Milk Tea,2,85,32,5,Walk-in
+ORD0823,2026-06-01,Silom,Brown Sugar Milk Tea,Milk Tea,3,105,42,10,Facebook
+ORD0824,2026-06-01,Asok,Peach Tea,Fruit Tea,1,85,28,5,Instagram
+ORD0825,2026-06-01,Bang Na,Passion Fruit Tea,Fruit Tea,1,90,30,0,Walk-in
+ORD0826,2026-06-01,Silom,Croissant,Snacks,5,65,28,10,Walk-in
+ORD0827,2026-06-02,Silom,Americano,Coffee,3,75,25,0,TikTok
+ORD0828,2026-06-02,Asok,Americano,Coffee,2,75,25,10,Walk-in
+ORD0829,2026-06-02,On Nut,Chocolate Cookie,Snacks,6,45,18,0,Facebook
+ORD0830,2026-06-02,On Nut,Classic Milk Tea,Milk Tea,1,85,32,0,Instagram
+ORD0831,2026-06-02,Siam,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0832,2026-06-02,Asok,Chocolate Cookie,Snacks,3,45,18,10,Walk-in
+ORD0833,2026-06-03,Asok,Classic Milk Tea,Milk Tea,2,85,32,0,Walk-in
+ORD0834,2026-06-03,Siam,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,TikTok
+ORD0835,2026-06-03,Silom,Chocolate Cookie,Snacks,2,45,18,15,Facebook
+ORD0836,2026-06-03,Silom,Matcha Milk Tea,Milk Tea,1,110,45,0,Facebook
+ORD0837,2026-06-03,Asok,Peach Tea,Fruit Tea,2,85,28,0,Facebook
+ORD0838,2026-06-04,Silom,Chocolate Cookie,Snacks,2,45,18,0,Walk-in
+ORD0839,2026-06-04,Asok,Americano,Coffee,4,75,25,10,Walk-in
+ORD0840,2026-06-04,Siam,Matcha Milk Tea,Milk Tea,2,110,45,0,TikTok
+ORD0841,2026-06-04,Siam,Brown Sugar Milk Tea,Milk Tea,4,105,42,10,Facebook
+ORD0842,2026-06-04,On Nut,Passion Fruit Tea,Fruit Tea,6,90,30,10,LINE
+ORD0843,2026-06-05,Siam,Peach Tea,Fruit Tea,3,85,28,0,LINE
+ORD0844,2026-06-05,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,10,Facebook
+ORD0845,2026-06-05,Siam,Matcha Milk Tea,Milk Tea,5,110,45,15,Facebook
+ORD0846,2026-06-05,Asok,Latte,Coffee,1,95,38,0,Walk-in
+ORD0847,2026-06-05,Asok,Chocolate Cookie,Snacks,4,45,18,0,LINE
+ORD0848,2026-06-06,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,0,Instagram
+ORD0849,2026-06-06,On Nut,Chocolate Cookie,Snacks,2,45,18,0,Walk-in
+ORD0850,2026-06-06,Bang Na,Classic Milk Tea,Milk Tea,2,85,32,10,Walk-in
+ORD0851,2026-06-06,Asok,Matcha Milk Tea,Milk Tea,5,110,45,15,Walk-in
+ORD0852,2026-06-06,Asok,Latte,Coffee,5,95,38,20,Instagram
+ORD0853,2026-06-06,Bang Na,Latte,Coffee,6,95,38,0,LINE
+ORD0854,2026-06-06,Bang Na,Croissant,Snacks,2,65,28,0,LINE
+ORD0855,2026-06-07,Bang Na,Peach Tea,Fruit Tea,2,85,28,10,Facebook
+ORD0856,2026-06-07,Asok,Classic Milk Tea,Milk Tea,3,85,32,15,Facebook
+ORD0857,2026-06-07,On Nut,Brown Sugar Milk Tea,Milk Tea,3,105,42,10,LINE
+ORD0858,2026-06-07,Bang Na,Chocolate Cookie,Snacks,1,45,18,10,TikTok
+ORD0859,2026-06-07,Siam,Latte,Coffee,3,95,38,15,TikTok
+ORD0860,2026-06-07,On Nut,Peach Tea,Fruit Tea,2,85,28,20,Instagram
+ORD0861,2026-06-08,Bang Na,Passion Fruit Tea,Fruit Tea,5,90,30,5,Walk-in
+ORD0862,2026-06-08,Asok,Americano,Coffee,2,75,25,10,Walk-in
+ORD0863,2026-06-08,On Nut,Croissant,Snacks,2,65,28,5,Instagram
+ORD0864,2026-06-08,Silom,Classic Milk Tea,Milk Tea,4,85,32,0,Walk-in
+ORD0865,2026-06-08,Asok,Classic Milk Tea,Milk Tea,6,85,32,5,Walk-in
+ORD0866,2026-06-08,Bang Na,Americano,Coffee,3,75,25,0,Facebook
+ORD0867,2026-06-08,Siam,Passion Fruit Tea,Fruit Tea,2,90,30,15,Walk-in
+ORD0868,2026-06-09,Siam,Americano,Coffee,1,75,25,0,LINE
+ORD0869,2026-06-09,Siam,Chocolate Cookie,Snacks,3,45,18,15,TikTok
+ORD0870,2026-06-09,Siam,Croissant,Snacks,3,65,28,10,Walk-in
+ORD0871,2026-06-09,Asok,Americano,Coffee,3,75,25,5,Walk-in
+ORD0872,2026-06-10,Silom,Brown Sugar Milk Tea,Milk Tea,5,105,42,0,Facebook
+ORD0873,2026-06-10,On Nut,Chocolate Cookie,Snacks,4,45,18,20,TikTok
+ORD0874,2026-06-10,Bang Na,Brown Sugar Milk Tea,Milk Tea,2,105,42,20,Facebook
+ORD0875,2026-06-10,On Nut,Croissant,Snacks,3,65,28,10,TikTok
+ORD0876,2026-06-10,Bang Na,Passion Fruit Tea,Fruit Tea,3,90,30,0,Walk-in
+ORD0877,2026-06-11,On Nut,Brown Sugar Milk Tea,Milk Tea,4,105,42,0,Facebook
+ORD0878,2026-06-11,Asok,Classic Milk Tea,Milk Tea,4,85,32,0,Walk-in
+ORD0879,2026-06-11,Silom,Matcha Milk Tea,Milk Tea,4,110,45,0,Facebook
+ORD0880,2026-06-11,Siam,Classic Milk Tea,Milk Tea,1,85,32,5,Facebook
+ORD0881,2026-06-12,On Nut,Peach Tea,Fruit Tea,2,85,28,0,Walk-in
+ORD0882,2026-06-12,Siam,Chocolate Cookie,Snacks,3,45,18,0,TikTok
+ORD0883,2026-06-12,Siam,Classic Milk Tea,Milk Tea,2,85,32,5,Instagram
+ORD0884,2026-06-12,Siam,Americano,Coffee,4,75,25,5,LINE
+ORD0885,2026-06-12,Silom,Classic Milk Tea,Milk Tea,3,85,32,0,LINE
+ORD0886,2026-06-12,Silom,Brown Sugar Milk Tea,Milk Tea,6,105,42,20,Instagram
+ORD0887,2026-06-12,Silom,Americano,Coffee,3,75,25,0,Facebook
+ORD0888,2026-06-13,Bang Na,Croissant,Snacks,3,65,28,10,Walk-in
+ORD0889,2026-06-13,Siam,Brown Sugar Milk Tea,Milk Tea,6,105,42,0,Facebook
+ORD0890,2026-06-13,On Nut,Passion Fruit Tea,Fruit Tea,2,90,30,10,Instagram
+ORD0891,2026-06-13,Bang Na,Brown Sugar Milk Tea,Milk Tea,5,105,42,20,Walk-in
+ORD0892,2026-06-13,Siam,Matcha Milk Tea,Milk Tea,5,110,45,5,Walk-in
+ORD0893,2026-06-13,Silom,Chocolate Cookie,Snacks,1,45,18,0,Walk-in
+ORD0894,2026-06-13,Bang Na,Croissant,Snacks,1,65,28,0,Walk-in
+ORD0895,2026-06-13,Silom,Latte,Coffee,4,95,38,0,LINE
+ORD0896,2026-06-14,Bang Na,Chocolate Cookie,Snacks,5,45,18,10,Facebook
+ORD0897,2026-06-14,On Nut,Croissant,Snacks,6,65,28,5,LINE
+ORD0898,2026-06-14,Asok,Croissant,Snacks,6,65,28,0,Facebook
+ORD0899,2026-06-15,On Nut,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0900,2026-06-15,Bang Na,Passion Fruit Tea,Fruit Tea,6,90,30,10,Walk-in
+ORD0901,2026-06-15,Siam,Peach Tea,Fruit Tea,6,85,28,15,Walk-in
+ORD0902,2026-06-15,Siam,Croissant,Snacks,2,65,28,5,Instagram
+ORD0903,2026-06-15,On Nut,Peach Tea,Fruit Tea,6,85,28,0,Walk-in
+ORD0904,2026-06-15,On Nut,Latte,Coffee,4,95,38,0,Walk-in
+ORD0905,2026-06-16,On Nut,Latte,Coffee,4,95,38,20,LINE
+ORD0906,2026-06-16,Silom,Americano,Coffee,5,75,25,10,Walk-in
+ORD0907,2026-06-16,Asok,Croissant,Snacks,3,65,28,0,LINE
+ORD0908,2026-06-16,Asok,Americano,Coffee,3,75,25,0,Walk-in
+ORD0909,2026-06-16,Silom,Passion Fruit Tea,Fruit Tea,5,90,30,5,Facebook
+ORD0910,2026-06-16,On Nut,Americano,Coffee,1,75,25,0,Walk-in
+ORD0911,2026-06-17,Bang Na,Peach Tea,Fruit Tea,5,85,28,20,Facebook
+ORD0912,2026-06-17,Siam,Croissant,Snacks,4,65,28,0,TikTok
+ORD0913,2026-06-17,Asok,Latte,Coffee,1,95,38,20,Walk-in
+ORD0914,2026-06-17,Silom,Classic Milk Tea,Milk Tea,5,85,32,15,Facebook
+ORD0915,2026-06-17,On Nut,Croissant,Snacks,6,65,28,0,Walk-in
+ORD0916,2026-06-17,Bang Na,Americano,Coffee,4,75,25,0,Facebook
+ORD0917,2026-06-17,Silom,Matcha Milk Tea,Milk Tea,6,110,45,15,Walk-in
+ORD0918,2026-06-17,Bang Na,Chocolate Cookie,Snacks,5,45,18,0,Walk-in
+ORD0919,2026-06-18,Siam,Peach Tea,Fruit Tea,1,85,28,20,Walk-in
+ORD0920,2026-06-18,Asok,Brown Sugar Milk Tea,Milk Tea,1,105,42,10,TikTok
+ORD0921,2026-06-18,Asok,Peach Tea,Fruit Tea,6,85,28,0,Instagram
+ORD0922,2026-06-18,Bang Na,Croissant,Snacks,4,65,28,0,LINE
+ORD0923,2026-06-18,On Nut,Croissant,Snacks,2,65,28,0,Facebook
+ORD0924,2026-06-19,Silom,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0925,2026-06-19,Bang Na,Classic Milk Tea,Milk Tea,3,85,32,5,Walk-in
+ORD0926,2026-06-19,Asok,Passion Fruit Tea,Fruit Tea,6,90,30,0,Walk-in
+ORD0927,2026-06-19,Silom,Matcha Milk Tea,Milk Tea,3,110,45,0,Walk-in
+ORD0928,2026-06-19,Bang Na,Peach Tea,Fruit Tea,4,85,28,10,Facebook
+ORD0929,2026-06-19,Bang Na,Classic Milk Tea,Milk Tea,6,85,32,10,Walk-in
+ORD0930,2026-06-19,Siam,Brown Sugar Milk Tea,Milk Tea,1,105,42,10,Facebook
+ORD0931,2026-06-19,Siam,Classic Milk Tea,Milk Tea,2,85,32,10,Walk-in
+ORD0932,2026-06-19,Bang Na,Matcha Milk Tea,Milk Tea,6,110,45,0,TikTok
+ORD0933,2026-06-20,Bang Na,Passion Fruit Tea,Fruit Tea,3,90,30,0,LINE
+ORD0934,2026-06-20,Siam,Americano,Coffee,6,75,25,0,Facebook
+ORD0935,2026-06-21,Siam,Matcha Milk Tea,Milk Tea,3,110,45,0,Walk-in
+ORD0936,2026-06-21,On Nut,Passion Fruit Tea,Fruit Tea,3,90,30,0,TikTok
+ORD0937,2026-06-21,Siam,Passion Fruit Tea,Fruit Tea,5,90,30,5,Instagram
+ORD0938,2026-06-21,Asok,Chocolate Cookie,Snacks,3,45,18,0,Walk-in
+ORD0939,2026-06-21,Siam,Americano,Coffee,2,75,25,0,Walk-in
+ORD0940,2026-06-21,Asok,Peach Tea,Fruit Tea,4,85,28,0,LINE
+ORD0941,2026-06-22,On Nut,Americano,Coffee,4,75,25,0,Walk-in
+ORD0942,2026-06-22,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,15,LINE
+ORD0943,2026-06-22,On Nut,Croissant,Snacks,3,65,28,10,Walk-in
+ORD0944,2026-06-22,Asok,Americano,Coffee,5,75,25,5,Instagram
+ORD0945,2026-06-22,Asok,Classic Milk Tea,Milk Tea,5,85,32,15,Facebook
+ORD0946,2026-06-23,Silom,Latte,Coffee,4,95,38,10,Facebook
+ORD0947,2026-06-23,Silom,Brown Sugar Milk Tea,Milk Tea,3,105,42,0,Walk-in
+ORD0948,2026-06-23,Siam,Americano,Coffee,5,75,25,15,Walk-in
+ORD0949,2026-06-23,Silom,Classic Milk Tea,Milk Tea,5,85,32,20,TikTok
+ORD0950,2026-06-23,Asok,Peach Tea,Fruit Tea,5,85,28,20,Instagram
+ORD0951,2026-06-23,Asok,Americano,Coffee,4,75,25,5,Walk-in
+ORD0952,2026-06-23,Bang Na,Chocolate Cookie,Snacks,3,45,18,5,Walk-in
+ORD0953,2026-06-24,Silom,Americano,Coffee,5,75,25,0,TikTok
+ORD0954,2026-06-24,On Nut,Chocolate Cookie,Snacks,4,45,18,0,Facebook
+ORD0955,2026-06-24,Asok,Chocolate Cookie,Snacks,1,45,18,15,Walk-in
+ORD0956,2026-06-24,Siam,Peach Tea,Fruit Tea,2,85,28,20,Walk-in
+ORD0957,2026-06-24,Asok,Peach Tea,Fruit Tea,2,85,28,15,LINE
+ORD0958,2026-06-25,Siam,Brown Sugar Milk Tea,Milk Tea,6,105,42,10,Facebook
+ORD0959,2026-06-25,Silom,Croissant,Snacks,3,65,28,0,Facebook
+ORD0960,2026-06-25,On Nut,Croissant,Snacks,5,65,28,10,Walk-in
+ORD0961,2026-06-25,Asok,Passion Fruit Tea,Fruit Tea,5,90,30,5,Walk-in
+ORD0962,2026-06-25,Bang Na,Peach Tea,Fruit Tea,1,85,28,0,Walk-in
+ORD0963,2026-06-25,Asok,Passion Fruit Tea,Fruit Tea,5,90,30,10,Walk-in
+ORD0964,2026-06-25,Bang Na,Latte,Coffee,4,95,38,0,Walk-in
+ORD0965,2026-06-25,On Nut,Chocolate Cookie,Snacks,3,45,18,0,Walk-in
+ORD0966,2026-06-25,On Nut,Classic Milk Tea,Milk Tea,5,85,32,0,Instagram
+ORD0967,2026-06-26,Silom,Passion Fruit Tea,Fruit Tea,5,90,30,10,Walk-in
+ORD0968,2026-06-26,On Nut,Croissant,Snacks,5,65,28,10,Facebook
+ORD0969,2026-06-26,On Nut,Peach Tea,Fruit Tea,4,85,28,0,Walk-in
+ORD0970,2026-06-26,Bang Na,Latte,Coffee,5,95,38,0,TikTok
+ORD0971,2026-06-26,Silom,Peach Tea,Fruit Tea,3,85,28,10,TikTok
+ORD0972,2026-06-26,On Nut,Croissant,Snacks,3,65,28,15,Instagram
+ORD0973,2026-06-26,Asok,Croissant,Snacks,6,65,28,0,Walk-in
+ORD0974,2026-06-27,Siam,Classic Milk Tea,Milk Tea,3,85,32,10,Walk-in
+ORD0975,2026-06-27,Silom,Peach Tea,Fruit Tea,3,85,28,10,Walk-in
+ORD0976,2026-06-27,Silom,Matcha Milk Tea,Milk Tea,3,110,45,0,Instagram
+ORD0977,2026-06-27,Asok,Croissant,Snacks,1,65,28,0,TikTok
+ORD0978,2026-06-28,Siam,Latte,Coffee,2,95,38,0,Facebook
+ORD0979,2026-06-28,Siam,Matcha Milk Tea,Milk Tea,3,110,45,0,Facebook
+ORD0980,2026-06-28,On Nut,Latte,Coffee,4,95,38,0,LINE
+ORD0981,2026-06-28,Siam,Croissant,Snacks,5,65,28,0,Walk-in
+ORD0982,2026-06-28,Siam,Croissant,Snacks,1,65,28,0,Facebook
+ORD0983,2026-06-28,Bang Na,Matcha Milk Tea,Milk Tea,2,110,45,5,Walk-in
+ORD0984,2026-06-28,Asok,Peach Tea,Fruit Tea,3,85,28,15,TikTok
+ORD0985,2026-06-28,Siam,Latte,Coffee,2,95,38,5,Walk-in
+ORD0986,2026-06-28,Bang Na,Croissant,Snacks,2,65,28,20,Facebook
+ORD0987,2026-06-28,On Nut,Brown Sugar Milk Tea,Milk Tea,2,105,42,10,Facebook
+ORD0988,2026-06-29,Bang Na,Chocolate Cookie,Snacks,5,45,18,0,Walk-in
+ORD0989,2026-06-29,Silom,Peach Tea,Fruit Tea,1,85,28,0,TikTok
+ORD0990,2026-06-29,Silom,Matcha Milk Tea,Milk Tea,6,110,45,10,TikTok
+ORD0991,2026-06-29,On Nut,Brown Sugar Milk Tea,Milk Tea,1,105,42,10,Walk-in
+ORD0992,2026-06-29,On Nut,Matcha Milk Tea,Milk Tea,2,110,45,10,LINE
+ORD0993,2026-06-29,On Nut,Latte,Coffee,1,95,38,0,Instagram
+ORD0994,2026-06-30,On Nut,Passion Fruit Tea,Fruit Tea,4,90,30,10,Walk-in
+ORD0995,2026-06-30,Bang Na,Brown Sugar Milk Tea,Milk Tea,3,105,42,10,Facebook
+ORD0996,2026-06-30,Bang Na,Chocolate Cookie,Snacks,2,45,18,0,Walk-in
+ORD0997,2026-06-30,Bang Na,Peach Tea,Fruit Tea,6,85,28,0,Instagram
+ORD0998,2026-06-30,Siam,Passion Fruit Tea,Fruit Tea,5,90,30,0,Walk-in
+ORD0999,2026-06-30,Bang Na,Chocolate Cookie,Snacks,5,45,18,10,Instagram
+ORD1000,2026-06-30,Bang Na,Croissant,Snacks,6,65,28,10,Walk-in
